@@ -16,86 +16,67 @@
     <style>
       :root {
         /* Light Mode Palette */
-        --bg-light: #ffffff; /* Updated background to white */
+        --bg-light: #f0f2f5;
         --text-light: #000000;
-        --card-bg-light: #ffffff;
-        --border-color: #000000;
-        --shadow-color: #000000;
-        --button-primary-bg-light: #2563eb;
+        --card-bg-light: rgba(255, 255, 255, 0.4);
+        --border-color-light: rgba(255, 255, 255, 0.3);
+        --shadow-color-light: rgba(0, 0, 0, 0.1);
+        --button-primary-bg-light: #007aff;
         --button-primary-text-light: #ffffff;
-        --button-primary-hover-bg-light: #1d4ed8;
-        --button-toggle-bg-light: #ffffff;
+        --button-primary-hover-bg-light: #0056b3;
+        --button-toggle-bg-light: rgba(255, 255, 255, 0.4);
         --button-toggle-text-light: #000000;
         --button-toggle-icon-light: #000000;
-        --summary-card-bg-light: #facc15;
-        --summary-card-text-light: #000000;
-        --table-header-bg-light: #34d399;
-        --table-header-text-light: #000000;
-        --table-even-row-bg-light: #f3f4f6;
-        --table-odd-row-bg-light: #ffffff;
+        --table-header-bg-light: rgba(52, 211, 153, 0.15);
+        --table-row-bg-light: rgba(255, 255, 255, 0.1);
         --table-data-text-light: var(--text-light);
-        --error-text-light: #9f1239;
-        --error-bg-light: #fecdd3;
-        --grid-line-color-light: rgba(
-          229,
-          231,
-          235,
-          0.8
-        ); /* From user request */
-        --marquee-bg-light: linear-gradient(90deg, #c4b5fd, #93c5fd);
-        --marquee-text-light: #ffffff;
+        --error-text-light: #d32f2f;
+        --error-bg-light: rgba(255, 205, 210, 0.6);
         --disclaimer-text-light: #4b5563;
-        --token-swap-section-bg-light: #f9fafb;
-        --badge-bg-light: #fef3c7; /* amber-100 */
-        --badge-text-light: #92400e; /* amber-800 */
-        --wallet-badge-bg-light: #dbeafe; /* blue-100 */
-        --wallet-badge-text-light: #1e40af; /* blue-800 */
-        --guide-list-marker-light: #2563eb; /* blue-600 for list markers */
-        --token-swap-info-text-light: #374151; /* gray-700 */
-        --calc-result-strong-light: #1d4ed8; /* blue-700 */
-        --bnb-bonus-text-light: #059669; /* green-600 */
-        --card-header-hover-bg-light: #f3f4f6; /* For card header hover */
-        --input-readonly-bg-light: #e5e7eb; /* gray-200 */
+        --guide-list-marker-light: #007aff;
+        --calc-result-strong-light: #0056b3;
+        --bnb-bonus-text-light: #059669;
+        --input-bg-light: rgba(255, 255, 255, 0.4);
+        --input-readonly-bg-light: rgba(229, 231, 235, 0.5);
+        --input-focus-shadow-light: 0 0 0 3px rgba(0, 122, 255, 0.3);
+        --success-text-light: #16a34a;
 
         /* Dark Mode Palette */
-        --bg-dark: #111827;
+        --bg-dark: #1c1c1e;
         --text-dark: #f3f4f6;
-        --card-bg-dark: #1f2937;
-        --button-primary-bg-dark: #2563eb;
+        --card-bg-dark: rgba(44, 44, 46, 0.45);
+        --border-color-dark: rgba(255, 255, 255, 0.1);
+        --shadow-color-dark: rgba(0, 0, 0, 0.25);
+        --button-primary-bg-dark: #0a84ff;
         --button-primary-text-dark: #ffffff;
-        --button-primary-hover-bg-dark: #1d4ed8;
-        --button-toggle-bg-dark: #374151;
+        --button-primary-hover-bg-dark: #0060df;
+        --button-toggle-bg-dark: rgba(58, 58, 60, 0.5);
         --button-toggle-text-dark: #f3f4f6;
         --button-toggle-icon-dark: #ffffff;
-        --summary-card-bg-dark: #facc15;
-        --summary-card-text-dark: var(--text-dark); /* Changed from #000000 */
-        --table-header-bg-dark: #34d399;
-        --table-header-text-dark: #000000;
-        --table-even-row-bg-dark: #374151;
-        --table-odd-row-bg-dark: #1f2937;
+        --table-header-bg-dark: rgba(52, 211, 153, 0.2);
+        --table-row-bg-dark: rgba(58, 58, 60, 0.3);
         --table-data-text-dark: #ffffff;
-        --error-text-dark: #9f1239;
-        --error-bg-dark: #fecdd3;
-        --grid-line-color-dark: rgba(255, 255, 255, 0.05);
-        --marquee-bg-dark: linear-gradient(90deg, #8b5cf6, #3b82f6);
-        --marquee-text-dark: #ffffff;
-        --disclaimer-text-dark: #9ca3af;
-        --token-swap-section-bg-dark: #374151;
-        --badge-bg-dark: #b45309; /* amber-700 */
-        --badge-text-dark: #fef3c7; /* amber-100 */
-        --wallet-badge-bg-dark: #1e3a8a; /* blue-800 */
-        --wallet-badge-text-dark: #bfdbfe; /* blue-200 */
-        --guide-list-marker-dark: #60a5fa; /* blue-400 for list markers */
-        --token-swap-info-text-dark: #d1d5db; /* gray-300 */
-        --calc-result-strong-dark: #60a5fa; /* blue-400 */
-        --bnb-bonus-text-dark: #34d399; /* green-400 */
-        --card-header-hover-bg-dark: #374151; /* For card header hover */
-        --input-readonly-bg-dark: #374151; /* gray-700 for dark mode */
+        --error-text-dark: #ef9a9a;
+        --error-bg-dark: rgba(229, 115, 115, 0.3);
+        --disclaimer-text-dark: #b0b0b0; /* Updated for better visibility */
+        --guide-list-marker-dark: #60a5fa;
+        --calc-result-strong-dark: #60a5fa;
+        --bnb-bonus-text-dark: #34d399;
+        --input-bg-dark: rgba(58, 58, 60, 0.5);
+        --input-readonly-bg-dark: rgba(58, 58, 60, 0.8);
+        --input-focus-shadow-dark: 0 0 0 3px rgba(10, 132, 255, 0.4);
+        --success-text-dark: #4ade80;
       }
 
       html,
       body {
         height: 100%;
+      }
+
+      @keyframes gradient-animation {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
       }
 
       body {
@@ -106,54 +87,14 @@
         display: flex;
         flex-direction: column;
         min-height: 100vh;
-        background-image: linear-gradient(
-            to right,
-            var(--grid-line-color-light) 1px,
-            transparent 1px
-          ),
-          linear-gradient(
-            to bottom,
-            var(--grid-line-color-light) 1px,
-            transparent 1px
-          ),
-          radial-gradient(
-            circle 500px at 20% 80%,
-            rgba(139, 92, 246, 0.3),
-            transparent
-          ),
-          radial-gradient(
-            circle 500px at 80% 20%,
-            rgba(59, 130, 246, 0.3),
-            transparent
-          );
-        background-size: 48px 48px, 48px 48px, 100% 100%, 100% 100%;
+        background: linear-gradient(-45deg, #ff7e5f, #feb47b, #86a8e7, #7f7fd5);
+        background-size: 400% 400%;
+        animation: gradient-animation 15s ease infinite;
         background-attachment: fixed;
       }
       body.dark-mode {
         background-color: var(--bg-dark);
         color: var(--text-dark);
-        background-image: linear-gradient(
-            to right,
-            var(--grid-line-color-dark) 1px,
-            transparent 1px
-          ),
-          linear-gradient(
-            to bottom,
-            var(--grid-line-color-dark) 1px,
-            transparent 1px
-          ),
-          radial-gradient(
-            circle 500px at 20% 80%,
-            rgba(139, 92, 246, 0.3),
-            transparent
-          ),
-          radial-gradient(
-            circle 500px at 80% 20%,
-            rgba(59, 130, 246, 0.3),
-            transparent
-          );
-        background-size: 48px 48px, 48px 48px, 100% 100%, 100% 100%;
-        background-attachment: fixed;
       }
       .main-container {
         width: 100%;
@@ -164,6 +105,7 @@
         padding-right: 1rem;
         flex-grow: 1;
         padding-bottom: 2rem;
+        padding-top: 1.5rem;
       }
       @media (min-width: 640px) {
         .main-container {
@@ -179,141 +121,60 @@
       }
 
       @keyframes border-shine {
-        0% {
-          background-position: 0% 0%;
-        }
-        100% {
-          background-position: 100% 0%;
-        }
+        0% { background-position: 0% 0%; }
+        100% { background-position: 200% 0%; }
       }
-
+      
       .top-shine-bar {
         position: fixed;
-        height: 4px;
+        height: 3px;
         top: 0px;
         left: 0;
         width: 100%;
-        background: linear-gradient(
-            to right,
-            rgb(67, 215, 100) 0%,
-            rgb(255, 183, 44) 12%,
-            rgb(255, 93, 0) 22%,
-            rgb(236, 10, 10) 33%,
-            rgb(180, 5, 183) 44%,
-            rgb(128, 0, 255) 55%,
-            rgb(40, 92, 255) 66%,
-            rgb(67, 215, 100) 77%,
-            rgb(255, 183, 44) 88%,
-            rgb(255, 93, 0) 100%
-          )
-          0% 0% / 300%;
-        animation: 2s linear 0s infinite alternate none running border-shine;
+        background: linear-gradient(90deg, #007aff, #0a84ff, #5856d6, #af52de, #007aff);
+        background-size: 200% auto;
+        animation: 2.5s linear 0s infinite alternate none running border-shine;
         z-index: 9999;
-      }
-
-      .neobrutalist-marquee {
-        background: var(--marquee-bg-light);
-        color: var(--marquee-text-light);
-        border: 3px solid var(--border-color);
-        border-radius: 0.5rem;
-        box-shadow: 6px 6px 0px var(--shadow-color);
-        padding: 0.75rem 1rem;
-        margin-bottom: 1.5rem;
-        font-weight: 700;
-        font-size: 1rem;
-        overflow: hidden;
-        transition: background-color 0.3s, color 0.3s;
-        white-space: nowrap;
-        position: relative;
-      }
-
-      body.dark-mode .neobrutalist-marquee {
-        background: var(--marquee-bg-dark);
-        color: var(--marquee-text-dark);
-      }
-      .neobrutalist-marquee .marquee-item {
-        display: inline-flex;
-        align-items: center;
-        margin-right: 1.5rem;
-        vertical-align: middle;
-      }
-      .neobrutalist-marquee .marquee-svg-item {
-        width: 20px;
-        height: 20px;
-        margin: 0 0.45rem;
-      }
-      .neobrutalist-marquee .marquee-svg-item path {
-        transition: fill 0.3s;
-      }
-      .neobrutalist-marquee
-        .marquee-item
-        .marquee-svg-item
-        path[fill="currentColor"] {
-        fill: var(--marquee-text-light);
-      }
-      body.dark-mode
-        .neobrutalist-marquee
-        .marquee-item
-        .marquee-svg-item
-        path[fill="currentColor"] {
-        fill: var(--marquee-text-dark);
-      }
-      .neobrutalist-marquee
-        .marquee-item
-        .marquee-svg-item
-        path[stroke="black"] {
-        stroke: var(--border-color);
-        fill: var(--marquee-text-light);
-      }
-      body.dark-mode
-        .neobrutalist-marquee
-        .marquee-item
-        .marquee-svg-item
-        path[stroke="black"] {
-        fill: var(--marquee-text-dark);
       }
 
       .neobrutalist-card {
         background-color: var(--card-bg-light);
-        border: 3px solid var(--border-color);
-        border-radius: 0.5rem;
-        box-shadow: 6px 6px 0px var(--shadow-color);
-        padding: 0; /* Padding will be handled by header and content */
-        margin-bottom: 1rem;
-        transition: background-color 0.3s;
+        border: 1px solid var(--border-color-light);
+        border-radius: 1.25rem;
+        box-shadow: 0 8px 32px 0 var(--shadow-color-light);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        padding: 0;
+        margin-bottom: 1.5rem;
+        transition: background-color 0.3s, border-color 0.3s, box-shadow 0.3s;
       }
       body.dark-mode .neobrutalist-card {
         background-color: var(--card-bg-dark);
+        border-color: var(--border-color-dark);
+        box-shadow: 0 8px 32px 0 var(--shadow-color-dark);
       }
 
       .card-header {
         display: flex;
         justify-content: space-between;
         align-items: center;
-        padding: 0.75rem 1rem; /* Tailwind p-3 equivalent for header */
+        padding: 1rem 1.25rem;
         cursor: pointer;
-        border-bottom: 2px solid transparent; /* For spacing, or actual border if content shown */
         transition: background-color 0.2s;
-      }
-      .neobrutalist-card:hover .card-header {
-        /* Subtle hover for header */
-        background-color: var(--card-header-hover-bg-light);
-      }
-      body.dark-mode .neobrutalist-card:hover .card-header {
-        background-color: var(--card-header-hover-bg-dark);
+        border-bottom: 1px solid transparent;
       }
       .card-header h1,
       .card-header h2 {
-        margin-bottom: 0 !important; /* Override existing margin for page-title/other titles */
+        margin-bottom: 0 !important;
       }
 
       .card-content {
-        padding: 1rem; /* Inner padding for card content */
-        border-top: 2px solid var(--grid-line-color-light); /* Separator line */
+        padding: 1.25rem;
+        border-top: 1px solid var(--border-color-light);
         transition: padding 0.3s ease-in-out, max-height 0.3s ease-in-out;
       }
       body.dark-mode .card-content {
-        border-top-color: var(--grid-line-color-dark);
+        border-top-color: var(--border-color-dark);
       }
       .card-content.hidden {
         display: none;
@@ -323,7 +184,7 @@
         display: block;
         margin-bottom: 0.5rem;
         font-size: 0.875rem;
-        font-weight: 700;
+        font-weight: 600;
         color: var(--text-light);
         transition: color 0.3s;
       }
@@ -333,30 +194,32 @@
 
       .input-field {
         width: 100%;
-        padding: 0.75rem;
-        border: 3px solid var(--border-color);
-        border-radius: 0.375rem;
+        padding: 0.75rem 1rem;
+        border: 1px solid var(--border-color-light);
+        border-radius: 0.5rem;
         font-size: 1rem;
-        background-color: var(--card-bg-light);
+        background-color: var(--input-bg-light);
         font-weight: 500;
         color: var(--text-light);
-        transition: transform 0.1s ease-out, box-shadow 0.1s ease-out,
-          background-color 0.3s, color 0.3s;
+        transition: background-color 0.3s, color 0.3s, border-color 0.3s, box-shadow 0.2s;
       }
       body.dark-mode .input-field {
-        background-color: var(--bg-dark);
+        background-color: var(--input-bg-dark);
         color: var(--text-dark);
+        border-color: var(--border-color-dark);
       }
       .input-field:focus {
         outline: none;
-        box-shadow: 3px 3px 0px var(--shadow-color);
-        transform: translate(-1px, -1px);
+        box-shadow: var(--input-focus-shadow-light);
+        border-color: var(--button-primary-bg-light);
+      }
+      body.dark-mode .input-field:focus {
+        box-shadow: var(--input-focus-shadow-dark);
+        border-color: var(--button-primary-bg-dark);
       }
       .input-field[readonly] {
         background-color: var(--input-readonly-bg-light);
         cursor: not-allowed;
-        box-shadow: none;
-        transform: none;
       }
       body.dark-mode .input-field[readonly] {
         background-color: var(--input-readonly-bg-dark);
@@ -365,786 +228,254 @@
       .toggle-button {
         background-color: var(--button-toggle-bg-light);
         color: var(--button-toggle-text-light);
-        font-weight: 700;
+        font-weight: 600;
         height: 44px;
-        padding: 0 0.75rem;
-        border-radius: 0.375rem;
-        border: 3px solid var(--border-color);
-        box-shadow: 3px 3px 0px var(--shadow-color);
-        transition: transform 0.1s ease-out, box-shadow 0.1s ease-out,
-          background-color 0.3s, color 0.3s;
+        padding: 0 1rem;
+        border-radius: 0.75rem;
+        border: 1px solid var(--border-color-light);
+        box-shadow: 0 2px 8px var(--shadow-color-light);
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+        transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.3s, color 0.3s;
         cursor: pointer;
         margin-left: 0.5rem;
         display: inline-flex;
         align-items: center;
         justify-content: center;
-        flex-shrink: 0;
-        gap: 0.35rem;
+        gap: 0.5rem;
       }
-
-      .toggle-button.icon-only {
-        width: 44px;
-        padding: 0;
-      }
-
+      .toggle-button.icon-only { width: 44px; padding: 0; }
       body.dark-mode .toggle-button {
         background-color: var(--button-toggle-bg-dark);
         color: var(--button-toggle-text-dark);
+        border-color: var(--border-color-dark);
+        box-shadow: 0 2px 8px var(--shadow-color-dark);
       }
-      .toggle-button .lucide,
-      .card-toggle-button .lucide {
-        width: 24px;
-        height: 24px;
-        stroke: var(--button-toggle-icon-light);
-        fill: none !important;
+      .toggle-button:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px var(--shadow-color-light);
+      }
+      body.dark-mode .toggle-button:hover { box-shadow: 0 4px 12px var(--shadow-color-dark); }
+      .toggle-button .lucide, .card-toggle-button .lucide {
+        width: 22px; height: 22px; stroke: var(--button-toggle-icon-light);
         transition: stroke 0.3s, transform 0.3s;
       }
-      .toggle-button .binance-logo {
-        width: 24px;
-        height: 24px;
-      }
-      body.dark-mode .toggle-button .lucide,
-      body.dark-mode .card-toggle-button .lucide {
-        stroke: var(--button-toggle-icon-dark);
-      }
-      .card-toggle-button .lucide.rotate-180 {
-        /* For chevron pointing up */
-        transform: rotate(180deg);
-      }
-
-      #twitterButton svg path {
-        fill: var(--button-toggle-icon-light);
-        transition: fill 0.3s;
-      }
-      body.dark-mode #twitterButton svg path {
-        fill: var(--button-toggle-icon-dark);
-      }
-      .toggle-button span {
-        font-size: 0.75rem;
-        line-height: 1.5;
-        color: var(--button-toggle-text-light);
-        transition: color 0.3s;
-      }
-      body.dark-mode .toggle-button span {
-        color: var(--button-toggle-text-dark);
-      }
-      #twitterButton span {
-        margin-left: 0.25rem;
-      }
-
-      .toggle-button:hover {
-        transform: translate(-1px, -1px);
-        box-shadow: 4px 4px 0px var(--shadow-color);
-      }
+      body.dark-mode .toggle-button .lucide, body.dark-mode .card-toggle-button .lucide { stroke: var(--button-toggle-icon-dark); }
+      #twitterButton svg path { fill: var(--button-toggle-icon-light); transition: fill 0.3s; }
+      body.dark-mode #twitterButton svg path { fill: var(--button-toggle-icon-dark); }
+      .toggle-button span { font-size: 0.875rem; }
 
       .simulate-button {
-        /* Also used for Calculate Trades button */
         width: 100%;
         background-color: var(--button-primary-bg-light);
         color: var(--button-primary-text-light);
-        font-weight: 800;
+        font-weight: 700;
         padding: 0.875rem 0;
-        border-radius: 0.375rem;
-        border: 3px solid var(--border-color);
+        border-radius: 0.75rem;
+        border: none;
         font-size: 1.125rem;
-        box-shadow: 4px 4px 0px var(--shadow-color);
-        transition: transform 0.1s ease-out, box-shadow 0.1s ease-out,
-          background-color 0.3s, color 0.3s;
+        box-shadow: 0 4px 15px rgba(0, 122, 255, 0.3);
+        transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.3s;
         cursor: pointer;
       }
       body.dark-mode .simulate-button {
         background-color: var(--button-primary-bg-dark);
         color: var(--button-primary-text-dark);
+        box-shadow: 0 4px 15px rgba(10, 132, 255, 0.4);
       }
       .simulate-button:hover {
         background-color: var(--button-primary-hover-bg-light);
-        transform: translate(-2px, -2px);
-        box-shadow: 6px 6px 0px var(--shadow-color);
+        transform: translateY(-3px);
+        box-shadow: 0 6px 20px rgba(0, 122, 255, 0.4);
       }
       body.dark-mode .simulate-button:hover {
         background-color: var(--button-primary-hover-bg-dark);
+        box-shadow: 0 6px 20px rgba(10, 132, 255, 0.5);
       }
       .simulate-button:active {
-        transform: translate(2px, 2px);
-        box-shadow: 2px 2px 0px var(--shadow-color);
-      }
-
-      .summary-card {
-        /* This is a specific card, will apply general neobrutalist-card and then specific header/content */
-        /* background-color already handled by neobrutalist-card and specific vars */
-      }
-      body.dark-mode .summary-card {
-        /* background-color already handled by neobrutalist-card and specific vars */
-      }
-      .summary-text {
-        /* This is the content of summary card */
-        font-size: 1.125rem;
-        font-weight: 700;
-        text-align: center;
-        color: var(
-          --summary-card-text-light
-        ); /* Ensure text color is applied */
-      }
-      body.dark-mode .summary-text {
-        color: var(--summary-card-text-dark);
+        transform: translateY(-1px);
+        box-shadow: 0 2px 10px rgba(0, 122, 255, 0.3);
       }
 
       .results-table {
-        width: 100%;
-        /* margin-top: 1rem;  This margin will be part of card-content padding */
-        border-collapse: collapse;
-        font-size: 0.875rem;
-        border: 3px solid var(--border-color);
+        width: 100%; border-collapse: collapse; font-size: 0.875rem;
+        border: none; background-color: transparent;
       }
-      .results-table th,
-      .results-table td {
-        border: 2px solid var(--border-color);
-        padding: 0.5rem;
-        text-align: left;
+      .results-table th, .results-table td {
+        border-bottom: 1px solid var(--border-color-light);
+        padding: 0.75rem; text-align: left;
         transition: background-color 0.3s, color 0.3s;
       }
+      body.dark-mode .results-table th, body.dark-mode .results-table td { border-color: var(--border-color-dark); }
       .results-table th {
-        background-color: var(--table-header-bg-light);
-        color: var(--table-header-text-light);
-        font-weight: 700;
-        border-bottom-width: 3px;
+        background-color: var(--table-header-bg-light); color: var(--text-light);
+        font-weight: 600;
       }
-      body.dark-mode .results-table th {
-        background-color: var(--table-header-bg-dark);
-        color: var(--table-header-text-dark);
-      }
-      .results-table td {
-        color: var(--table-data-text-light);
-      }
-      body.dark-mode .results-table td {
-        color: var(--table-data-text-dark);
-      }
-      .results-table td.text-center {
-        text-align: center;
-      }
-      .results-table tr:nth-child(even) td {
-        background-color: var(--table-even-row-bg-light);
-      }
-      body.dark-mode .results-table tr:nth-child(even) td {
-        background-color: var(--table-even-row-bg-dark);
-      }
-      .results-table tr:nth-child(odd) td {
-        background-color: var(--table-odd-row-bg-light);
-      }
-      body.dark-mode .results-table tr:nth-child(odd) td {
-        background-color: var(--table-odd-row-bg-dark);
-      }
+      body.dark-mode .results-table th { background-color: var(--table-header-bg-dark); color: var(--text-dark); }
+      .results-table tr { background-color: var(--table-row-bg-light); }
+      body.dark-mode .results-table tr { background-color: var(--table-row-bg-dark); }
+      .results-table td { color: var(--table-data-text-light); }
+      body.dark-mode .results-table td { color: var(--table-data-text-dark); }
+      .results-table td.text-center { text-align: center; }
+      .results-table tr:last-child td { border-bottom: none; }
+      .results-table th:first-child { border-top-left-radius: 0.75rem; }
+      .results-table th:last-child { border-top-right-radius: 0.75rem; }
+      .results-table tr:last-child td:first-child { border-bottom-left-radius: 0.75rem; }
+      .results-table tr:last-child td:last-child { border-bottom-right-radius: 0.75rem; }
 
       .error-message-style {
-        color: var(--error-text-light);
-        background-color: var(--error-bg-light);
-        border: 3px solid var(--border-color);
-        padding: 0.75rem;
-        border-radius: 0.375rem;
-        font-size: 0.875rem;
-        text-align: center;
-        font-weight: 600;
-        box-shadow: 4px 4px 0px var(--shadow-color);
-        transition: background-color 0.3s, color 0.3s;
+        color: var(--error-text-light); background-color: var(--error-bg-light);
+        border: 1px solid var(--error-text-light); padding: 0.75rem 1rem; border-radius: 0.75rem;
+        font-size: 0.875rem; text-align: center; font-weight: 600;
+        backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px);
       }
       body.dark-mode .error-message-style {
-        color: var(--error-text-dark);
-        background-color: var(--error-bg-dark);
+        color: var(--error-text-dark); background-color: var(--error-bg-dark);
+        border-color: var(--error-text-dark);
       }
 
       .page-title {
-        /* Used in Alpha Sim Card Header */
-        font-size: 1.75rem;
-        font-weight: 800;
-        text-align: center;
-        /* margin-bottom: 1.5rem; Removed, header handles spacing */
-        color: var(--text-light);
-        transition: color 0.3s;
+        font-size: 1.75rem; font-weight: 700; text-align: center;
+        color: var(--text-light); transition: color 0.3s;
       }
-      body.dark-mode .page-title {
-        color: var(--text-dark);
+      body.dark-mode .page-title { color: var(--text-dark); }
+      .controls-container { display: flex; justify-content: flex-end; align-items: center; margin-bottom: 1.5rem; }
+      #alphaScoreSimulatorCard .card-header h1, #resultsCard .card-header h2, #guideCard .card-header h2, #volumeCalcCard .card-header h2, #alphaVolumeCard .card-header h1, #summaryCard .card-header h2 {
+        color: var(--text-light); transition: color 0.3s; flex-grow: 1;
       }
-      .controls-container {
-        display: flex;
-        justify-content: flex-end; /* UPDATED */
-        align-items: center;
-        margin-bottom: 1rem;
-        flex-wrap: nowrap; /* UPDATED */
-      }
-      #alphaScoreSimulatorCard .card-header h1, /* Targeting specific h1 */
-      #resultsCard .card-header h2, 
-      #guideCard .card-header h2, 
-      #volumeCalcCard .card-header h2,
-      #alphaVolumeCard .card-header h1,
-      #summaryCard .card-header h2 {
-        /* Targeting title in summary card header */
-        color: var(--text-light);
-        transition: color 0.3s;
-        flex-grow: 1; /* Allow title to take space */
-      }
-      body.dark-mode #alphaScoreSimulatorCard .card-header h1,
-      body.dark-mode #resultsCard .card-header h2,
-      body.dark-mode #guideCard .card-header h2,
-      body.dark-mode #volumeCalcCard .card-header h2,
-      body.dark-mode #alphaVolumeCard .card-header h1,
-      body.dark-mode #summaryCard .card-header h2 {
+      body.dark-mode #alphaScoreSimulatorCard .card-header h1, body.dark-mode #resultsCard .card-header h2, body.dark-mode #guideCard .card-header h2, body.dark-mode #volumeCalcCard .card-header h2, body.dark-mode #alphaVolumeCard .card-header h1, body.dark-mode #summaryCard .card-header h2 {
         color: var(--text-dark);
       }
 
-      .disclaimer-text {
-        font-size: 0.75rem;
-        text-align: center;
-        margin-top: 1.5rem;
-        padding: 0.5rem;
-        color: var(--disclaimer-text-light);
-        transition: color 0.3s;
-      }
-      body.dark-mode .disclaimer-text {
-        color: var(--disclaimer-text-dark);
-      }
+      .disclaimer-text { font-size: 0.8rem; text-align: center; margin-top: 1.5rem; padding: 0.5rem; color: var(--disclaimer-text-light); transition: color 0.3s; }
+      body.dark-mode .disclaimer-text { color: var(--disclaimer-text-dark); }
 
-      /* Guide Card Styles */
-      #guideCard ul {
-        list-style-type: none;
-        padding-left: 0;
-      }
-      #guideCard li {
-        position: relative;
-        padding-left: 1.75rem;
-        margin-bottom: 0.75rem;
-        font-size: 0.875rem;
-        line-height: 1.6;
-      }
+      #guideCard ul { list-style-type: none; padding-left: 0; }
+      #guideCard li { position: relative; padding-left: 1.75rem; margin-bottom: 0.75rem; font-size: 0.9rem; line-height: 1.6; }
       #guideCard li::before {
-        content: "→";
-        position: absolute;
-        left: 0;
-        top: 0;
-        font-weight: bold;
-        color: var(--guide-list-marker-light);
-        transition: color 0.3s;
+        content: "✦"; position: absolute; left: 0; top: 2px; font-weight: bold;
+        color: var(--guide-list-marker-light); transition: color 0.3s;
       }
-      body.dark-mode #guideCard li::before {
-        color: var(--guide-list-marker-dark);
-      }
-      #guideCard strong {
-        font-weight: 700;
-        color: var(--button-primary-bg-light);
-      }
-      body.dark-mode #guideCard strong {
-        color: #93c5fd;
-      }
-
-      /* START: Animated Checkbox Styles */
-      .toggle-container {
-        display: flex;
-        align-items: center;
-        margin-bottom: 0.75rem; /* Spacing between checkboxes */
-        justify-content: flex-start;
-        padding-left: 0.25rem;
-      }
-      .toggle-container input[type="checkbox"] {
-        /* Hide the default checkbox */
-        opacity: 0;
-        position: absolute;
-        width: 1.25em;
-        height: 1.25em;
-      }
-      .toggle-container label {
-        font-size: 0.875rem;
-        font-weight: 600;
-        color: var(--text-light);
-        cursor: pointer;
-        display: inline-flex;
-        align-items: center;
-        gap: 0.75rem;
-        transition: transform 0.1s ease-out;
-      }
-      body.dark-mode .toggle-container label {
-        color: var(--text-dark);
-      }
-      .toggle-container label:active {
-        transform: scale(0.95);
-      }
+      body.dark-mode #guideCard li::before { color: var(--guide-list-marker-dark); }
+      #guideCard strong { font-weight: 700; color: var(--button-primary-bg-light); }
+      body.dark-mode #guideCard strong { color: #93c5fd; }
+      
+      .toggle-container { display: flex; align-items: center; margin-bottom: 0.75rem; justify-content: flex-start; }
+      .toggle-container input[type="checkbox"] { opacity: 0; position: absolute; width: 1.25em; height: 1.25em; }
+      .toggle-container label { font-size: 0.875rem; font-weight: 600; color: var(--text-light); cursor: pointer; display: inline-flex; align-items: center; gap: 0.75rem; transition: transform 0.1s ease-out; }
+      body.dark-mode .toggle-container label { color: var(--text-dark); }
       .custom-checkbox-box {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        width: 1.25em;
-        height: 1.25em;
-        border: 2px solid var(--border-color);
-        border-radius: 0.125rem;
-        transition: background-color 0.3s, border-color 0.3s;
+        display: flex; align-items: center; justify-content: center; width: 1.35em; height: 1.35em;
+        border: 1px solid var(--border-color-light); border-radius: 0.375rem; transition: background-color 0.3s, border-color 0.3s;
+        background-color: rgba(0,0,0,0.1);
       }
-      .custom-checkbox-box svg {
-        width: 0.85em;
-        height: 0.85em;
-        stroke: var(--button-primary-text-light);
-        stroke-width: 3.5;
-      }
-      body.dark-mode .custom-checkbox-box svg {
-        stroke: var(--button-primary-text-dark);
-      }
-      .custom-checkbox-box svg path {
-        stroke-dasharray: 100;
-        stroke-dashoffset: 100;
-        transition: stroke-dashoffset 0.4s 0.1s ease-out;
-      }
-      .toggle-container
-        input[type="checkbox"]:checked
-        + label
-        .custom-checkbox-box {
-        background-color: var(--button-primary-bg-light);
-        border-color: var(--button-primary-bg-light);
-      }
-      body.dark-mode
-        .toggle-container
-        input[type="checkbox"]:checked
-        + label
-        .custom-checkbox-box {
-        background-color: var(--button-primary-bg-dark);
-        border-color: var(--button-primary-bg-dark);
-      }
-      .toggle-container
-        input[type="checkbox"]:checked
-        + label
-        .custom-checkbox-box
-        svg
-        path {
-        stroke-dashoffset: 0;
-      }
-      /* END: Animated Checkbox Styles */
+      body.dark-mode .custom-checkbox-box { border-color: var(--border-color-dark); background-color: rgba(255,255,255,0.1); }
+      .custom-checkbox-box svg { width: 0.9em; height: 0.9em; stroke: var(--button-primary-text-light); stroke-width: 3; }
+      .toggle-container input[type="checkbox"]:checked + label .custom-checkbox-box { background-color: var(--button-primary-bg-light); border-color: var(--button-primary-bg-light); }
+      body.dark-mode .toggle-container input[type="checkbox"]:checked + label .custom-checkbox-box { background-color: var(--button-primary-bg-dark); border-color: var(--button-primary-bg-dark); }
+      .custom-checkbox-box svg path { stroke-dasharray: 100; stroke-dashoffset: 100; transition: stroke-dashoffset 0.4s 0.1s ease-out; }
+      .toggle-container input[type="checkbox"]:checked + label .custom-checkbox-box svg path { stroke-dashoffset: 0; }
 
-      #volumeCalcResults {
-        margin-top: 1.5rem; /* Tailwind mt-6 */
-      }
-      .calc-result-item {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        padding: 0.5rem 0; /* Tailwind py-2 */
-        border-bottom: 1px dashed var(--grid-line-color-light);
-        font-size: 0.875rem; /* Standardized font size for results */
-      }
-      body.dark-mode .calc-result-item {
-        border-bottom-color: var(--grid-line-color-dark);
-      }
-      .calc-result-item:last-child {
-        border-bottom: none;
-      }
-      .calc-result-label {
-        font-weight: 500; /* Tailwind font-medium */
-        color: var(--text-light);
-        margin-right: 0.5rem;
-        flex-shrink: 0; /* Prevent label from shrinking too much */
-      }
-      body.dark-mode .calc-result-label {
-        color: var(--text-dark);
-      }
-      .calc-result-value {
-        font-weight: 600; /* Tailwind font-semibold */
-        color: var(--calc-result-strong-light); /* Make all values stand out */
-        text-align: right; /* Align value to the right */
-      }
-      body.dark-mode .calc-result-value {
-        color: var(--calc-result-strong-dark);
-      }
-      .calc-result-value strong {
-        color: var(
-          --calc-result-strong-light
-        ); /* Ensure strong tag uses the same color */
-      }
-      body.dark-mode .calc-result-value strong {
-        color: var(--calc-result-strong-dark);
-      }
+      .calc-result-item { display: flex; justify-content: space-between; align-items: center; padding: 0.75rem 0.5rem; border-bottom: 1px solid var(--border-color-light); }
+      body.dark-mode .calc-result-item { border-bottom-color: var(--border-color-dark); }
+      .calc-result-item:last-child { border-bottom: none; }
+      .calc-result-value { font-weight: 600; color: var(--calc-result-strong-light); }
+      body.dark-mode .calc-result-value { color: var(--calc-result-strong-dark); }
+      .calc-result-item.trades-needed-item .calc-result-label, .calc-result-item.trades-needed-item .calc-result-value { font-size: 1.125rem; }
+      .calc-result-item.trades-needed-item .calc-result-value strong { font-size: 1.5rem; }
+      
+      .summary-text { text-align: center; }
 
-      /* Specific styling for "Approx. Trades Needed" to make it larger */
-      .calc-result-item.trades-needed-item .calc-result-label,
-      .calc-result-item.trades-needed-item .calc-result-value {
-        font-size: 1.125rem; /* text-lg */
-      }
-      .calc-result-item.trades-needed-item .calc-result-value strong {
-        font-size: 1.5rem; /* text-2xl */
-      }
-
-      #otherChainBonusResultItem .bnb-bonus-text,
-      #bscBonusResultItem .bnb-bonus-text {
-        color: var(--bnb-bonus-text-light) !important;
-      }
-      body.dark-mode #otherChainBonusResultItem .bnb-bonus-text,
-      body.dark-mode #bscBonusResultItem .bnb-bonus-text {
-        color: var(--bnb-bonus-text-dark) !important;
-      }
-      #otherChainBonusResultItem strong,
-      #bscBonusResultItem strong {
-        color: var(--bnb-bonus-text-light) !important;
-      }
-      body.dark-mode #otherChainBonusResultItem strong,
-      body.dark-mode #bscBonusResultItem strong {
-        color: var(--bnb-bonus-text-dark) !important;
-      }
-
-      /* START: Highlight Text Animation Styles */
-      @keyframes highlight-bg-animation {
-        0% {
-          background-size: 0% 100%;
-        }
-        100% {
-          background-size: 100% 100%;
-        }
-      }
-      .highlight-text-nav {
-        position: relative;
-        display: inline-block;
-        font-size: 1.5rem;
+      #tradesNeededResult {
+        color: var(--success-text-light);
         font-weight: 700;
-        padding: 0.25rem 0.5rem;
-        border-radius: 0.375rem;
-        color: var(--text-light);
-        /* UPDATED: Binance yellow gradient */
-        background-image: linear-gradient(to right, #f0b90b, #f8d33a);
-        background-repeat: no-repeat;
-        background-position: left center;
-        animation: highlight-bg-animation 1.5s ease-out forwards;
-        background-size: 0% 100%;
       }
-      body.dark-mode .highlight-text-nav {
-        color: #000; /* Black text on yellow looks better in dark mode too */
-        background-image: linear-gradient(to right, #f0b90b, #f8d33a);
-      }
-      /* END: Highlight Text Animation Styles */
-
-      /* START: Trades Needed Value Style */
-      .trades-needed-highlight {
-        color: var(--bnb-bonus-text-light) !important;
-        font-weight: 800 !important;
-      }
-      body.dark-mode .trades-needed-highlight {
-        color: var(--bnb-bonus-text-dark) !important;
-      }
-      /* END: Trades Needed Value Style */
-
-      /* START: Alpha Volume Card Styles */
-      #alphaVolumeCard .last-up {
-        text-align: left;
-        font-size: 0.8rem;
-        color: var(--disclaimer-text-light);
-        margin-bottom: 12px;
-      }
-      body.dark-mode #alphaVolumeCard .last-up {
-        color: var(--disclaimer-text-dark);
+      body.dark-mode #tradesNeededResult {
+        color: var(--success-text-dark);
       }
 
-      #alphaVolumeCard #bar {
-        display: flex;
-        flex-wrap: wrap;
-        align-items: center;
-        gap: 8px;
-        padding: 0;
-        margin-bottom: 1rem;
+      @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      .spinning { animation: spin 1s linear infinite; }
+      #alphaVolumeCard .last-up { font-size:.8rem; color:var(--disclaimer-text-light); }
+      body.dark-mode #alphaVolumeCard .last-up { color: var(--disclaimer-text-dark); }
+      #alphaVolumeCard #bar { display:flex; flex-wrap:wrap; align-items:center; gap:8px; padding: 0; margin-bottom: 1rem; }
+      #alphaVolumeCard #bar-left { display:flex; flex-wrap:wrap; align-items:center; gap:8px; width: 100%; }
+      #alphaVolumeCard #search { flex: 1; }
+      #alphaVolumeCard #bar-left input, #alphaVolumeCard #refreshBtn {
+        padding: 0.6rem 0.75rem; border-radius: 0.5rem; font-size: 0.875rem;
+        background-color: var(--input-bg-light); border: 1px solid var(--border-color-light); color: var(--text-light);
       }
-      #alphaVolumeCard #bar-left {
-        flex: 1;
-        display: flex;
-        flex-wrap: wrap;
-        align-items: center;
-        gap: 8px;
-      }
-      #alphaVolumeCard #bar-left input {
-        flex: 1;
-        min-width: 160px;
-      }
-      #alphaVolumeCard #bar-left input[type="text"] {
-        width: 120px;
-      }
-      #alphaVolumeCard #bar-left input[type="datetime-local"] {
-        width: 190px;
-      }
-      #alphaVolumeCard #bar-left input,
-      #alphaVolumeCard #rangeBtn,
+      body.dark-mode #alphaVolumeCard #bar-left input, body.dark-mode #alphaVolumeCard #refreshBtn { background-color: var(--input-bg-dark); border-color: var(--border-color-dark); color: var(--text-dark); }
+      #alphaVolumeCard #bar-left input:focus { outline: none; box-shadow: var(--input-focus-shadow-light); border-color: var(--button-primary-bg-light); }
+      body.dark-mode #alphaVolumeCard #bar-left input:focus { box-shadow: var(--input-focus-shadow-dark); border-color: var(--button-primary-bg-dark); }
       #alphaVolumeCard #refreshBtn {
-        padding: 0.5rem;
-        border: 2px solid var(--border-color);
-        border-radius: 0.375rem;
-        font-size: 0.875rem;
-        background-color: var(--card-bg-light);
-        font-weight: 500;
-        color: var(--text-light);
+        background-color: var(--button-primary-bg-light); color: var(--button-primary-text-light); cursor: pointer;
+        font-weight: 600; display: inline-flex; align-items: center; gap: 0.35rem; transition: transform 0.2s, background-color 0.2s;
       }
-      body.dark-mode #alphaVolumeCard #bar-left input,
-      body.dark-mode #alphaVolumeCard #rangeBtn,
-      body.dark-mode #alphaVolumeCard #refreshBtn {
-        background-color: var(--card-bg-dark);
-        color: var(--text-dark);
-      }
-      #alphaVolumeCard #rangeBtn,
-      #alphaVolumeCard #refreshBtn {
-        background-color: var(--button-primary-bg-light);
-        color: var(--button-primary-text-light);
-        cursor: pointer;
-        font-weight: 600;
-      }
-      body.dark-mode #alphaVolumeCard #rangeBtn,
-      body.dark-mode #alphaVolumeCard #refreshBtn {
-        background-color: var(--button-primary-bg-dark);
-        color: var(--button-primary-text-dark);
-      }
-      #alphaVolumeCard .btn[disabled] {
-        background: #9ca3af;
-        border-color: #9ca3af;
-        cursor: not-allowed;
-      }
-      #alphaVolumeCard .badge {
-        display: none;
-        padding: 0 6px;
-        border-radius: 10px;
-        font-size: 0.7rem;
-        font-weight: 700;
-        background: #fff;
-        color: var(--button-primary-bg-light);
-      }
-
-      #alphaVolumeCard #tokenTable {
-        width: 100%;
-        border-collapse: collapse;
-        min-width: 600px;
-        overflow-x: auto;
-      }
-      #alphaVolumeCard th,
-      #alphaVolumeCard td {
-        padding: 10px 6px;
-        border-bottom: 1px solid var(--grid-line-color-light);
-        font-size: 0.85rem;
-        text-align: left;
-        white-space: nowrap;
-      }
-      body.dark-mode #alphaVolumeCard th,
-      body.dark-mode #alphaVolumeCard td {
-        border-bottom-color: var(--grid-line-color-dark);
-      }
-      #alphaVolumeCard tbody tr:hover {
-        background: rgba(0, 0, 0, 0.04);
-        cursor: pointer;
-      }
-      body.dark-mode #alphaVolumeCard tbody tr:hover {
-        background: rgba(255, 255, 255, 0.04);
-      }
-      #alphaVolumeCard th {
-        font-weight: 700;
-      }
-      #alphaVolumeCard th.sortable {
-        cursor: pointer;
-        user-select: none;
-        position: relative;
-      }
+      body.dark-mode #alphaVolumeCard #refreshBtn { background-color: var(--button-primary-bg-dark); color: var(--button-primary-text-dark); }
+      #alphaVolumeCard #refreshBtn:not([disabled]):hover { background-color: var(--button-primary-hover-bg-light); transform: translateY(-2px); }
+      body.dark-mode #alphaVolumeCard #refreshBtn:not([disabled]):hover { background-color: var(--button-primary-hover-bg-dark); }
+      #alphaVolumeCard .badge{ display:none; padding:2px 8px; border-radius:10px; font-size:.7rem; font-weight:700; background:var(--button-primary-text-light); color:var(--button-primary-bg-light); }
+      #alphaVolumeCard #tokenTable { width:100%; border-collapse:collapse; background-color: transparent; }
+      #alphaVolumeCard th, #alphaVolumeCard td { padding:12px 8px; border-bottom:1px solid var(--border-color-light); font-size:.85rem; text-align:left; white-space:nowrap; }
+      body.dark-mode #alphaVolumeCard th, body.dark-mode #alphaVolumeCard td { border-bottom-color: var(--border-color-dark); }
+      #alphaVolumeCard tbody tr:hover { background-color: rgba(0,0,0,.04); }
+      body.dark-mode #alphaVolumeCard tbody tr:hover { background-color: rgba(255,255,255,0.08); }
+      #alphaVolumeCard th { font-weight: 600; }
+      #alphaVolumeCard th.sortable { cursor:pointer; user-select:none; position:relative }
       #alphaVolumeCard th.sortable::after {
-        content: "▲";
-        position: absolute;
-        right: 4px;
-        font-size: 0.6rem;
-        color: var(--text-light);
-        transform: scale(0.8);
-        opacity: 0;
-        transition: opacity 0.2s;
+        content:''; border: 4px solid transparent; position:absolute; right:6px; top: 50%; transform: translateY(-50%);
+        border-bottom-color: var(--text-light); opacity: 0.3;
       }
-      body.dark-mode #alphaVolumeCard th.sortable::after {
-        color: var(--text-dark);
-      }
-      #alphaVolumeCard th.sortable.desc::after {
-        content: "▼";
-        opacity: 1;
-      }
-      #alphaVolumeCard th.sortable.asc::after {
-        content: "▲";
-        opacity: 1;
-      }
-      #alphaVolumeCard .star {
-        cursor: pointer;
-        font-size: 1rem;
-        color: var(--disclaimer-text-light);
-        user-select: none;
-        transition: transform 0.15s, color 0.15s;
-      }
-      #alphaVolumeCard .star.fav {
-        color: #f7b500;
-      }
-      .star.bounce {
-        transform: scale(1.4);
-      }
-      #alphaVolumeCard .logo {
-        width: 18px;
-        height: 18px;
-        margin-right: 4px;
-        vertical-align: middle;
-        border-radius: 50%;
-      }
-      #alphaVolumeCard .up {
-        color: #16a34a;
-      }
-      #alphaVolumeCard .down {
-        color: #dc2626;
-      }
-      #alphaVolumeCard .subl {
-        display: block;
-        font-size: 0.72rem;
-        color: var(--disclaimer-text-light);
-      }
-      body.dark-mode #alphaVolumeCard .subl {
-        color: var(--disclaimer-text-dark);
-      }
-
-      .new-token-icon {
-        display: inline-block;
-        width: 16px;
-        height: 16px;
-        vertical-align: middle;
-        margin-left: 6px;
-        color: var(--summary-card-bg-light); /* Yellow */
-      }
-      .bsc-icon-bonus {
-        display: inline-block;
-        width: 16px;
-        height: 16px;
-        vertical-align: middle;
-        margin: 0 4px;
-        color: var(--summary-card-bg-light); /* Yellow */
-      }
-      body.dark-mode .new-token-icon,
-      body.dark-mode .bsc-icon-bonus {
-        color: var(--summary-card-bg-dark); /* Same yellow */
-      }
-
+      body.dark-mode #alphaVolumeCard th.sortable::after { border-bottom-color: var(--text-dark); }
+      #alphaVolumeCard th.sortable.asc::after { border-bottom-color: transparent; border-top-color: var(--button-primary-bg-light); opacity: 1; transform: translateY(-25%);}
+      #alphaVolumeCard th.sortable.desc::after { border-bottom-color: var(--button-primary-bg-light); opacity: 1; transform: translateY(-75%); }
+      #alphaVolumeCard .star { cursor:pointer; font-size:1.1rem; color:var(--disclaimer-text-light); user-select:none; transition:transform .15s,color .15s }
+      #alphaVolumeCard .star.fav { color:#f7b500 } .star.bounce { transform:scale(1.4) }
+      #alphaVolumeCard .logo { width:22px; height:22px; margin-right:6px; vertical-align:middle; border-radius:50% }
+      #alphaVolumeCard .up { color:#34c759 }
+      #alphaVolumeCard .down { color:#ff3b30 }
+      #alphaVolumeCard .subl { display:block; font-size:.72rem; color:var(--disclaimer-text-light) }
+      body.dark-mode #alphaVolumeCard .subl { color: var(--disclaimer-text-dark) }
+      .new-token-icon, .bsc-icon-bonus { display: inline-block; width: 16px; height: 16px; vertical-align: middle; margin-left: 6px; color: #facc15; }
       #toast {
-        position: fixed;
-        bottom: 40px;
-        left: 50%;
-        transform: translateX(-50%);
-        background: rgba(0, 0, 0, 0.8);
-        color: #fff;
-        padding: 8px 16px;
-        border-radius: 6px;
-        font-size: 0.85rem;
-        opacity: 0;
-        pointer-events: none;
-        transition: opacity 0.3s;
-        z-index: 10000;
+        position:fixed; bottom:-100px; left:50%; transform:translateX(-50%);
+        background:rgba(20,20,20,.8); color:#fff; padding:10px 20px; border-radius:0.75rem;
+        font-size:.9rem; opacity:0; pointer-events:none; transition:opacity .3s, bottom 0.3s; z-index: 10000;
+        backdrop-filter: blur(5px);
       }
-      #customVol {
-        margin: 1rem 0;
-        font-size: 0.9rem;
-        color: var(--button-primary-bg-light);
+      #toast.show { opacity:1; bottom: 40px; }
+      p.bonus-remark { font-size: 0.8rem; color: var(--bnb-bonus-text-light); padding-left: 0.25rem; margin-top: 0.5rem; margin-bottom: 1rem; font-weight: 500; }
+      body.dark-mode p.bonus-remark { color: var(--bnb-bonus-text-dark); }
+      .bonus-button-container {
+        display: flex; width: 100%; border-radius: 0.75rem; background-color: var(--input-bg-light);
+        border: 1px solid var(--border-color-light); padding: 4px; overflow: hidden;
       }
-      body.dark-mode #customVol {
-        color: #93c5fd;
-      }
-      p.bonus-remark {
-        font-size: 0.75rem;
-        color: var(--bnb-bonus-text-light);
-        padding-left: 0.25rem;
-        margin-top: 0.25rem;
-        margin-bottom: 0.75rem;
-        font-weight: 500;
-      }
-      body.dark-mode p.bonus-remark {
-        color: var(--bnb-bonus-text-dark);
-      }
+      body.dark-mode .bonus-button-container { background-color: var(--input-bg-dark); border-color: var(--border-color-dark); }
       .bonus-button {
-        padding: 0.75rem 0.5rem;
-        font-size: 0.875rem;
-        font-weight: 600;
-        text-align: center;
-        background-color: var(--card-bg-light);
-        color: var(--text-light);
-        border: none;
-        cursor: pointer;
+        flex: 1; padding: 0.6rem 0.5rem; font-size: 0.875rem; font-weight: 600;
+        text-align: center; background-color: transparent; color: var(--text-light);
+        border: none; cursor: pointer; border-radius: 0.5rem;
         transition: background-color 0.2s, color 0.2s;
-        border-right: 2px solid var(--border-color);
       }
-      .bonus-button:last-child {
-        border-right: none;
-      }
+      body.dark-mode .bonus-button { color: var(--text-dark); }
       .bonus-button.active {
-        background-color: var(--button-primary-bg-light);
-        color: var(--button-primary-text-light);
-      }
-      body.dark-mode .bonus-button {
-        background-color: var(--card-bg-dark);
-        color: var(--text-dark);
-        border-right-color: var(--border-color);
+        background-color: var(--button-primary-bg-light); color: var(--button-primary-text-light);
+        box-shadow: 0 2px 8px rgba(0, 122, 255, 0.3);
       }
       body.dark-mode .bonus-button.active {
-        background-color: var(--button-primary-bg-dark);
-        color: var(--button-primary-text-dark);
-      }
-      /* END: Alpha Volume Card Styles */
-
-      @media (max-width: 760px) {
-        #alphaVolumeCard #bar-left input[type="datetime-local"] {
-          flex: 1;
-          min-width: 140px;
-        }
+        background-color: var(--button-primary-bg-dark); color: var(--button-primary-text-dark);
+        box-shadow: 0 2px 8px rgba(10, 132, 255, 0.4);
       }
 
       @media (max-width: 640px) {
-        /* sm breakpoint */
-        .controls-container {
-          flex-direction: row; /* Keep as row */
-          justify-content: flex-end; /* Align to the right */
-        }
-        .toggle-button {
-          margin-top: 0;
-        }
-        .page-title {
-          font-size: 1.5rem;
-        }
-        .results-table th,
-        .results-table td {
-          padding: 0.3rem;
-          font-size: 0.75rem;
-        }
-        .neobrutalist-marquee {
-          font-size: 0.875rem;
-          padding: 0.5rem 0.75rem;
-        }
-        .neobrutalist-marquee .marquee-item svg {
-          width: 16px;
-          height: 16px;
-        }
-        .slippage-badge,
-        .wallet-badge {
-          font-size: 0.75rem;
-          padding: 0.25rem 0.5rem;
-        }
-        #guideCard li {
-          font-size: 0.8rem;
-        }
-        .token-swap-additional-info {
-          font-size: 0.8rem;
-        }
-        .toggle-container {
-          flex-direction: column;
-          align-items: flex-start;
-          justify-content: flex-start; /* Align to left on small screens */
-        }
-        .toggle-container input[type="checkbox"] {
-          margin-bottom: 0.25rem;
-        }
-        .calc-result-item {
-          flex-direction: column;
-          align-items: flex-start;
-        }
-        .calc-result-value {
-          margin-top: 0.125rem;
-          text-align: left;
-        }
-        /* Adjust font sizes for calculator results on small screens */
-        .calc-result-item.trades-needed-item .calc-result-label,
-        .calc-result-item.trades-needed-item .calc-result-value {
-          font-size: 1rem; /* text-base for smaller screens */
-        }
-        .calc-result-item.trades-needed-item .calc-result-value strong {
-          font-size: 1.25rem; /* text-xl for smaller screens */
-        }
+        .page-title { font-size: 1.5rem; }
+        .results-table th, .results-table td { padding: 0.5rem; font-size: 0.8rem; }
+        #guideCard li { font-size: 0.85rem; }
+        .calc-result-item { flex-direction: column; align-items: flex-start; }
+        .calc-result-value { margin-top: 0.25rem; text-align: left; }
+        .calc-result-item.trades-needed-item .calc-result-label, .calc-result-item.trades-needed-item .calc-result-value { font-size: 1rem; }
+        .calc-result-item.trades-needed-item .calc-result-value strong { font-size: 1.25rem; }
       }
     </style>
   </head>
@@ -1152,7 +483,6 @@
     <div class="top-shine-bar"></div>
     <div class="main-container">
       <div class="controls-container">
-        <!-- Buttons are now on the right -->
         <div>
           <a
             href="https://accounts.binance.com/register?ref=380270089"
@@ -1160,10 +490,7 @@
             rel="noopener noreferrer"
             id="binanceButton"
             class="toggle-button icon-only">
-            <img
-              class="binance-logo"
-              src="https://images.icon-icons.com/3053/PNG/512/binance_macos_bigsur_icon_190342.png"
-              alt="Binance Logo" />
+            <img class="binance-logo" style="width: 24px; height: 24px;" src="https://images.icon-icons.com/3053/PNG/512/binance_macos_bigsur_icon_190342.png" alt="Binance Logo">
           </a>
           <a
             href="https://x.com/drv3v"
@@ -1188,579 +515,6 @@
         </div>
       </div>
 
-      <marquee
-        class="neobrutalist-marquee"
-        behavior="scroll"
-        direction="left"
-        scrollamount="5">
-        <span class="marquee-item">HASHNODE</span>
-        <span class="marquee-item">
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            fill="none"
-            viewBox="0 0 200 200"
-            class="marquee-svg-item">
-            <g clip-path="url(#cs_clip_1_triangle-4)">
-              <mask
-                id="cs_mask_1_triangle-4"
-                style="mask-type: alpha"
-                width="200"
-                height="200"
-                x="0"
-                y="0"
-                maskUnits="userSpaceOnUse">
-                <path
-                  fill="currentColor"
-                  d="M0 0a99.977 99.977 0 0029.273 70.71 100.027 100.027 0 0070.71 29.306V0H0zm99.984 100.016H200V0a100.028 100.028 0 00-70.735 29.292 99.976 99.976 0 00-29.281 70.724zm0 0V200H200a99.957 99.957 0 00-29.293-70.703 100.02 100.02 0 00-70.723-29.281zm0 0H0V200a100.017 100.017 0 0070.703-29.292 99.963 99.963 0 0029.28-70.692z"></path>
-              </mask>
-              <g mask="url(#cs_mask_1_triangle-4)">
-                <path fill="#fff" d="M200 0H0v200h200V0z"></path>
-                <path fill="#07FFE1" d="M200 0H0v200h200V0z"></path>
-                <path
-                  fill="url(#paint0_linear_748_4949)"
-                  d="M200 0H0v200h200V0z"></path>
-                <g filter="url(#filter0_f_748_4949)">
-                  <ellipse
-                    cx="162.682"
-                    cy="0.587"
-                    fill="#FFD749"
-                    rx="83"
-                    ry="57"
-                    transform="rotate(-33.875 162.682 .587)"></ellipse>
-                </g>
-              </g>
-            </g>
-            <defs>
-              <filter
-                id="filter0_f_748_4949"
-                width="291.802"
-                height="272.361"
-                x="16.781"
-                y="-135.593"
-                color-interpolation-filters="sRGB"
-                filterUnits="userSpaceOnUse">
-                <feFlood
-                  flood-opacity="0"
-                  result="BackgroundImageFix"></feFlood>
-                <feBlend
-                  in="SourceGraphic"
-                  in2="BackgroundImageFix"
-                  result="shape"></feBlend>
-                <feGaussianBlur
-                  result="effect1_foregroundBlur_748_4949"
-                  stdDeviation="35"></feGaussianBlur>
-              </filter>
-              <linearGradient
-                id="paint0_linear_748_4949"
-                x1="38"
-                x2="119"
-                y1="14.5"
-                y2="181.5"
-                gradientUnits="userSpaceOnUse">
-                <stop stop-color="#FFE500"></stop>
-                <stop offset="1" stop-color="#07FFE1"></stop>
-              </linearGradient>
-              <clipPath id="cs_clip_1_triangle-4">
-                <path fill="#fff" d="M0 0H200V200H0z"></path>
-              </clipPath>
-            </defs>
-            <g
-              style="mix-blend-mode: overlay"
-              mask="url(#cs_mask_1_triangle-4)">
-              <path
-                fill="gray"
-                stroke="transparent"
-                d="M200 0H0v200h200V0z"
-                filter="url(#cs_noise_1_triangle-4)"></path>
-            </g>
-            <defs>
-              <filter
-                id="cs_noise_1_triangle-4"
-                width="100%"
-                height="100%"
-                x="0%"
-                y="0%"
-                filterUnits="objectBoundingBox">
-                <feTurbulence
-                  baseFrequency="0.6"
-                  numOctaves="5"
-                  result="out1"
-                  seed="4"></feTurbulence>
-                <feComposite
-                  in="out1"
-                  in2="SourceGraphic"
-                  operator="in"
-                  result="out2"></feComposite>
-                <feBlend
-                  in="SourceGraphic"
-                  in2="out2"
-                  mode="overlay"
-                  result="out3"></feBlend>
-              </filter>
-            </defs>
-          </svg>
-        </span>
-        <span class="marquee-item">0xPRERICH</span>
-        <span class="marquee-item">
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            fill="none"
-            viewBox="0 0 200 200"
-            class="marquee-svg-item">
-            <g clip-path="url(#cs_clip_1_misc-4)">
-              <mask
-                id="cs_mask_1_misc-4"
-                style="mask-type: alpha"
-                width="137"
-                height="200"
-                x="31"
-                y="0"
-                maskUnits="userSpaceOnUse">
-                <path
-                  fill="currentColor"
-                  d="M82 124H44.017c-9.288 0-15.054-10.119-10.334-18.135l58.26-98.942C99.186-5.377 118-.23 118 14.053V76h37.982c9.288 0 15.054 10.12 10.334 18.135l-58.26 98.942C100.813 205.377 82 200.23 82 185.948V124z"></path>
-              </mask>
-              <g mask="url(#cs_mask_1_misc-4)">
-                <path fill="#fff" d="M200 0H0v200h200V0z"></path>
-                <path
-                  fill="url(#paint0_linear_748_5038)"
-                  d="M200 0H0v200h200V0z"></path>
-                <g filter="url(#filter0_f_748_5038)">
-                  <path fill="#18A0FB" d="M216 79H96v135h120V79z"></path>
-                </g>
-              </g>
-            </g>
-            <defs>
-              <filter
-                id="filter0_f_748_5038"
-                width="245"
-                height="260"
-                x="33.5"
-                y="16.5"
-                color-interpolation-filters="sRGB"
-                filterUnits="userSpaceOnUse">
-                <feFlood
-                  flood-opacity="0"
-                  result="BackgroundImageFix"></feFlood>
-                <feBlend
-                  in="SourceGraphic"
-                  in2="BackgroundImageFix"
-                  result="shape"></feBlend>
-                <feGaussianBlur
-                  result="effect1_foregroundBlur_748_5038"
-                  stdDeviation="31.25"></feGaussianBlur>
-              </filter>
-              <linearGradient
-                id="paint0_linear_748_5038"
-                x1="38"
-                x2="119"
-                y1="14.5"
-                y2="181.5"
-                gradientUnits="userSpaceOnUse">
-                <stop stop-color="#FFE500"></stop>
-                <stop offset="1" stop-color="#07FFE1"></stop>
-              </linearGradient>
-              <clipPath id="cs_clip_1_misc-4">
-                <path fill="#fff" d="M0 0H200V200H0z"></path>
-              </clipPath>
-            </defs>
-            <g style="mix-blend-mode: overlay" mask="url(#cs_mask_1_misc-4)">
-              <path
-                fill="gray"
-                stroke="transparent"
-                d="M200 0H0v200h200V0z"
-                filter="url(#cs_noise_1_misc-4)"></path>
-            </g>
-            <defs>
-              <filter
-                id="cs_noise_1_misc-4"
-                width="100%"
-                height="100%"
-                x="0%"
-                y="0%"
-                filterUnits="objectBoundingBox">
-                <feTurbulence
-                  baseFrequency="0.6"
-                  numOctaves="5"
-                  result="out1"
-                  seed="4"></feTurbulence>
-                <feComposite
-                  in="out1"
-                  in2="SourceGraphic"
-                  operator="in"
-                  result="out2"></feComposite>
-                <feBlend
-                  in="SourceGraphic"
-                  in2="out2"
-                  mode="overlay"
-                  result="out3"></feBlend>
-              </filter>
-            </defs>
-          </svg>
-        </span>
-        <span class="marquee-item">BINANCE ALPHA</span>
-        <span class="marquee-item">
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            fill="none"
-            viewBox="0 0 200 200"
-            class="marquee-svg-item">
-            <g clip-path="url(#cs_clip_1_rectangle-6)">
-              <mask
-                id="cs_mask_1_rectangle-6"
-                style="mask-type: alpha"
-                width="200"
-                height="200"
-                x="0"
-                y="0"
-                maskUnits="userSpaceOnUse">
-                <path
-                  fill="currentColor"
-                  d="M150 0v50H50V0h100zM50 150V50H0v100h50zM150 150V50h50v100h-50zM150 150H50v50h100v-50z"></path>
-              </mask>
-              <g mask="url(#cs_mask_1_rectangle-6)">
-                <path fill="#07FFE1" d="M200 0H0v200h200V0z"></path>
-                <path
-                  fill="url(#paint0_linear_748_5083)"
-                  d="M200 0H0v200h200V0z"></path>
-              </g>
-            </g>
-            <defs>
-              <linearGradient
-                id="paint0_linear_748_5083"
-                x1="38"
-                x2="119"
-                y1="14.5"
-                y2="181.5"
-                gradientUnits="userSpaceOnUse">
-                <stop stop-color="#FFE500"></stop>
-                <stop offset="1" stop-color="#07FFE1"></stop>
-              </linearGradient>
-              <clipPath id="cs_clip_1_rectangle-6">
-                <path fill="#fff" d="M0 0H200V200H0z"></path>
-              </clipPath>
-            </defs>
-            <g
-              style="mix-blend-mode: overlay"
-              mask="url(#cs_mask_1_rectangle-6)">
-              <path
-                fill="gray"
-                stroke="transparent"
-                d="M200 0H0v200h200V0z"
-                filter="url(#cs_noise_1_rectangle-6)"></path>
-            </g>
-            <defs>
-              <filter
-                id="cs_noise_1_rectangle-6"
-                width="100%"
-                height="100%"
-                x="0%"
-                y="0%"
-                filterUnits="objectBoundingBox">
-                <feTurbulence
-                  baseFrequency="0.6"
-                  numOctaves="5"
-                  result="out1"
-                  seed="4"></feTurbulence>
-                <feComposite
-                  in="out1"
-                  in2="SourceGraphic"
-                  operator="in"
-                  result="out2"></feComposite>
-                <feBlend
-                  in="SourceGraphic"
-                  in2="out2"
-                  mode="overlay"
-                  result="out3"></feBlend>
-              </filter>
-            </defs>
-          </svg>
-        </span>
-        <span class="marquee-item">HASHNODE</span>
-        <span class="marquee-item">
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            fill="none"
-            viewBox="0 0 200 200"
-            class="marquee-svg-item">
-            <g clip-path="url(#cs_clip_1_triangle-4)">
-              <mask
-                id="cs_mask_1_triangle-4"
-                style="mask-type: alpha"
-                width="200"
-                height="200"
-                x="0"
-                y="0"
-                maskUnits="userSpaceOnUse">
-                <path
-                  fill="currentColor"
-                  d="M0 0a99.977 99.977 0 0029.273 70.71 100.027 100.027 0 0070.71 29.306V0H0zm99.984 100.016H200V0a100.028 100.028 0 00-70.735 29.292 99.976 99.976 0 00-29.281 70.724zm0 0V200H200a99.957 99.957 0 00-29.293-70.703 100.02 100.02 0 00-70.723-29.281zm0 0H0V200a100.017 100.017 0 0070.703-29.292 99.963 99.963 0 0029.28-70.692z"></path>
-              </mask>
-              <g mask="url(#cs_mask_1_triangle-4)">
-                <path fill="#fff" d="M200 0H0v200h200V0z"></path>
-                <path fill="#07FFE1" d="M200 0H0v200h200V0z"></path>
-                <path
-                  fill="url(#paint0_linear_748_4949)"
-                  d="M200 0H0v200h200V0z"></path>
-                <g filter="url(#filter0_f_748_4949)">
-                  <ellipse
-                    cx="162.682"
-                    cy="0.587"
-                    fill="#FFD749"
-                    rx="83"
-                    ry="57"
-                    transform="rotate(-33.875 162.682 .587)"></ellipse>
-                </g>
-              </g>
-            </g>
-            <defs>
-              <filter
-                id="filter0_f_748_4949"
-                width="291.802"
-                height="272.361"
-                x="16.781"
-                y="-135.593"
-                color-interpolation-filters="sRGB"
-                filterUnits="userSpaceOnUse">
-                <feFlood
-                  flood-opacity="0"
-                  result="BackgroundImageFix"></feFlood>
-                <feBlend
-                  in="SourceGraphic"
-                  in2="BackgroundImageFix"
-                  result="shape"></feBlend>
-                <feGaussianBlur
-                  result="effect1_foregroundBlur_748_4949"
-                  stdDeviation="35"></feGaussianBlur>
-              </filter>
-              <linearGradient
-                id="paint0_linear_748_4949"
-                x1="38"
-                x2="119"
-                y1="14.5"
-                y2="181.5"
-                gradientUnits="userSpaceOnUse">
-                <stop stop-color="#FFE500"></stop>
-                <stop offset="1" stop-color="#07FFE1"></stop>
-              </linearGradient>
-              <clipPath id="cs_clip_1_triangle-4">
-                <path fill="#fff" d="M0 0H200V200H0z"></path>
-              </clipPath>
-            </defs>
-            <g
-              style="mix-blend-mode: overlay"
-              mask="url(#cs_mask_1_triangle-4)">
-              <path
-                fill="gray"
-                stroke="transparent"
-                d="M200 0H0v200h200V0z"
-                filter="url(#cs_noise_1_triangle-4)"></path>
-            </g>
-            <defs>
-              <filter
-                id="cs_noise_1_triangle-4"
-                width="100%"
-                height="100%"
-                x="0%"
-                y="0%"
-                filterUnits="objectBoundingBox">
-                <feTurbulence
-                  baseFrequency="0.6"
-                  numOctaves="5"
-                  result="out1"
-                  seed="4"></feTurbulence>
-                <feComposite
-                  in="out1"
-                  in2="SourceGraphic"
-                  operator="in"
-                  result="out2"></feComposite>
-                <feBlend
-                  in="SourceGraphic"
-                  in2="out2"
-                  mode="overlay"
-                  result="out3"></feBlend>
-              </filter>
-            </defs>
-          </svg>
-        </span>
-        <span class="marquee-item">0xPRERICH</span>
-        <span class="marquee-item">
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            fill="none"
-            viewBox="0 0 200 200"
-            class="marquee-svg-item">
-            <g clip-path="url(#cs_clip_1_misc-4)">
-              <mask
-                id="cs_mask_1_misc-4"
-                style="mask-type: alpha"
-                width="137"
-                height="200"
-                x="31"
-                y="0"
-                maskUnits="userSpaceOnUse">
-                <path
-                  fill="currentColor"
-                  d="M82 124H44.017c-9.288 0-15.054-10.119-10.334-18.135l58.26-98.942C99.186-5.377 118-.23 118 14.053V76h37.982c9.288 0 15.054 10.12 10.334 18.135l-58.26 98.942C100.813 205.377 82 200.23 82 185.948V124z"></path>
-              </mask>
-              <g mask="url(#cs_mask_1_misc-4)">
-                <path fill="#fff" d="M200 0H0v200h200V0z"></path>
-                <path
-                  fill="url(#paint0_linear_748_5038)"
-                  d="M200 0H0v200h200V0z"></path>
-                <g filter="url(#filter0_f_748_5038)">
-                  <path fill="#18A0FB" d="M216 79H96v135h120V79z"></path>
-                </g>
-              </g>
-            </g>
-            <defs>
-              <filter
-                id="filter0_f_748_5038"
-                width="245"
-                height="260"
-                x="33.5"
-                y="16.5"
-                color-interpolation-filters="sRGB"
-                filterUnits="userSpaceOnUse">
-                <feFlood
-                  flood-opacity="0"
-                  result="BackgroundImageFix"></feFlood>
-                <feBlend
-                  in="SourceGraphic"
-                  in2="BackgroundImageFix"
-                  result="shape"></feBlend>
-                <feGaussianBlur
-                  result="effect1_foregroundBlur_748_5038"
-                  stdDeviation="31.25"></feGaussianBlur>
-              </filter>
-              <linearGradient
-                id="paint0_linear_748_5038"
-                x1="38"
-                x2="119"
-                y1="14.5"
-                y2="181.5"
-                gradientUnits="userSpaceOnUse">
-                <stop stop-color="#FFE500"></stop>
-                <stop offset="1" stop-color="#07FFE1"></stop>
-              </linearGradient>
-              <clipPath id="cs_clip_1_misc-4">
-                <path fill="#fff" d="M0 0H200V200H0z"></path>
-              </clipPath>
-            </defs>
-            <g style="mix-blend-mode: overlay" mask="url(#cs_mask_1_misc-4)">
-              <path
-                fill="gray"
-                stroke="transparent"
-                d="M200 0H0v200h200V0z"
-                filter="url(#cs_noise_1_misc-4)"></path>
-            </g>
-            <defs>
-              <filter
-                id="cs_noise_1_misc-4"
-                width="100%"
-                height="100%"
-                x="0%"
-                y="0%"
-                filterUnits="objectBoundingBox">
-                <feTurbulence
-                  baseFrequency="0.6"
-                  numOctaves="5"
-                  result="out1"
-                  seed="4"></feTurbulence>
-                <feComposite
-                  in="out1"
-                  in2="SourceGraphic"
-                  operator="in"
-                  result="out2"></feComposite>
-                <feBlend
-                  in="SourceGraphic"
-                  in2="out2"
-                  mode="overlay"
-                  result="out3"></feBlend>
-              </filter>
-            </defs>
-          </svg>
-        </span>
-        <span class="marquee-item">BINANCE ALPHA</span>
-        <span class="marquee-item">
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            fill="none"
-            viewBox="0 0 200 200"
-            class="marquee-svg-item">
-            <g clip-path="url(#cs_clip_1_rectangle-6)">
-              <mask
-                id="cs_mask_1_rectangle-6"
-                style="mask-type: alpha"
-                width="200"
-                height="200"
-                x="0"
-                y="0"
-                maskUnits="userSpaceOnUse">
-                <path
-                  fill="currentColor"
-                  d="M150 0v50H50V0h100zM50 150V50H0v100h50zM150 150V50h50v100h-50zM150 150H50v50h100v-50z"></path>
-              </mask>
-              <g mask="url(#cs_mask_1_rectangle-6)">
-                <path fill="#07FFE1" d="M200 0H0v200h200V0z"></path>
-                <path
-                  fill="url(#paint0_linear_748_5083)"
-                  d="M200 0H0v200h200V0z"></path>
-              </g>
-            </g>
-            <defs>
-              <linearGradient
-                id="paint0_linear_748_5083"
-                x1="38"
-                x2="119"
-                y1="14.5"
-                y2="181.5"
-                gradientUnits="userSpaceOnUse">
-                <stop stop-color="#FFE500"></stop>
-                <stop offset="1" stop-color="#07FFE1"></stop>
-              </linearGradient>
-              <clipPath id="cs_clip_1_rectangle-6">
-                <path fill="#fff" d="M0 0H200V200H0z"></path>
-              </clipPath>
-            </defs>
-            <g
-              style="mix-blend-mode: overlay"
-              mask="url(#cs_mask_1_rectangle-6)">
-              <path
-                fill="gray"
-                stroke="transparent"
-                d="M200 0H0v200h200V0z"
-                filter="url(#cs_noise_1_rectangle-6)"></path>
-            </g>
-            <defs>
-              <filter
-                id="cs_noise_1_rectangle-6"
-                width="100%"
-                height="100%"
-                x="0%"
-                y="0%"
-                filterUnits="objectBoundingBox">
-                <feTurbulence
-                  baseFrequency="0.6"
-                  numOctaves="5"
-                  result="out1"
-                  seed="4"></feTurbulence>
-                <feComposite
-                  in="out1"
-                  in2="SourceGraphic"
-                  operator="in"
-                  result="out2"></feComposite>
-                <feBlend
-                  in="SourceGraphic"
-                  in2="out2"
-                  mode="overlay"
-                  result="out3"></feBlend>
-              </filter>
-            </defs>
-          </svg>
-        </span>
-      </marquee>
-
       <!-- How to Use Card -->
       <div id="guideCard" class="neobrutalist-card">
         <div class="card-header" data-collapsible-target="guideContent">
@@ -1774,7 +528,7 @@
             <i data-lucide="chevron-down" class="card-toggle-icon w-6 h-6"></i>
           </button>
         </div>
-        <div id="guideContent" class="card-content pt-4 hidden">
+        <div id="guideContent" class="card-content hidden">
           <ul id="guideList">
             <li data-translate="guideStep1"></li>
             <li data-translate="guideStep7"></li>
@@ -1792,14 +546,14 @@
           </h2>
           <button
             aria-label="Toggle volume calculator content"
-            aria-expanded="true"
+            aria-expanded="false"
             class="card-toggle-button p-1">
-            <i data-lucide="chevron-up" class="card-toggle-icon w-6 h-6"></i>
+            <i data-lucide="chevron-down" class="card-toggle-icon w-6 h-6"></i>
           </button>
         </div>
-        <div id="volumeCalcContent" class="card-content pt-4">
+        <div id="volumeCalcContent" class="card-content hidden">
           <div id="volumeCalcErrorMessageContainer" class="mb-4"></div>
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-8 mb-2">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-8 mb-4">
             <div>
               <label
                 for="initialInvestmentVolCalc"
@@ -1829,27 +583,13 @@
                 min="1" />
             </div>
           </div>
-          <label class="input-label" data-translate="bonusSelectionLabel"
-            >Bonus Option</label
-          >
-          <div
-            id="bonusOptions"
-            class="flex w-full rounded-md border-2 border-[var(--border-color)] mb-2">
-            <button
-              class="bonus-button flex-1 rounded-l-sm active"
-              data-multiplier="1"
-              data-translate="notNewTokenToggleLabel"></button>
-            <button
-              class="bonus-button flex-1"
-              data-multiplier="2"
-              data-translate="otherChainToggleLabel"></button>
-            <button
-              class="bonus-button flex-1 rounded-r-sm"
-              data-multiplier="4"
-              data-translate="bscChainToggleLabel"
-              class="inline-flex items-center"></button>
+          <label class="input-label" data-translate="bonusSelectionLabel">Bonus Option</label>
+          <div id="bonusOptions" class="bonus-button-container mb-2">
+              <button class="bonus-button flex-1 active" data-multiplier="1" data-translate="notNewTokenToggleLabel"></button>
+              <button class="bonus-button flex-1" data-multiplier="2" data-translate="otherChainToggleLabel"></button>
+              <button class="bonus-button flex-1" data-multiplier="4" data-translate="bscChainToggleLabel" class="inline-flex items-center"></button>
           </div>
-          <p class="bonus-remark" data-translate="bonusRemark"></p>
+           <p class="bonus-remark" data-translate="bonusRemark"></p>
 
           <button
             id="calculateTradesButton"
@@ -1914,7 +654,6 @@
               ></span>
             </div>
             <div class="calc-result-item">
-              <!-- Reordered: Total Actual Volume before Trades Needed -->
               <span class="calc-result-label" data-translate="volCalcMsg5"
                 >Total Actual Volume:</span
               >
@@ -1927,7 +666,6 @@
                 >Approx. Trades Needed:</span
               >
               <span id="tradesNeededResult" class="calc-result-value">
-                <!-- Content injected by JS -->
               </span>
             </div>
           </div>
@@ -1947,7 +685,7 @@
             <i data-lucide="chevron-up" class="card-toggle-icon w-6 h-6"></i>
           </button>
         </div>
-        <div id="alphaScoreContent" class="card-content pt-4">
+        <div id="alphaScoreContent" class="card-content">
           <div id="errorMessageContainer" class="mb-4"></div>
 
           <div
@@ -2058,8 +796,8 @@
             <i data-lucide="chevron-up" class="card-toggle-icon w-6 h-6"></i>
           </button>
         </div>
-        <div id="summaryContent" class="card-content pt-4">
-          <p id="summaryText" class="summary-text"></p>
+        <div id="summaryContent" class="card-content">
+          <p id="summaryText" class="summary-text text-lg"></p>
         </div>
       </div>
 
@@ -2075,7 +813,7 @@
             <i data-lucide="chevron-up" class="card-toggle-icon w-6 h-6"></i>
           </button>
         </div>
-        <div id="resultsContent" class="card-content pt-4">
+        <div id="resultsContent" class="card-content">
           <div class="overflow-x-auto">
             <table class="results-table">
               <thead>
@@ -2094,56 +832,42 @@
           </div>
         </div>
       </div>
-
+      
       <!-- Alpha Volume Card -->
       <div id="alphaVolumeCard" class="neobrutalist-card">
         <div class="card-header" data-collapsible-target="alphaVolumeContent">
-          <h1
-            class="page-title"
-            data-translate="alphaVolumeTitle"
-            style="text-align: center; flex-grow: 1">
-            Alpha Volume
+          <h1 class="page-title" data-translate="alphaVolumeTitle" style="text-align: center; flex-grow: 1;">
+            Alpha Volume Board
           </h1>
           <button
             aria-label="Toggle alpha volume content"
-            aria-expanded="false"
+            aria-expanded="true"
             class="card-toggle-button p-1">
-            <i data-lucide="chevron-down" class="card-toggle-icon w-6 h-6"></i>
+            <i data-lucide="chevron-up" class="card-toggle-icon w-6 h-6"></i>
           </button>
         </div>
-        <div id="alphaVolumeContent" class="card-content pt-4 hidden">
+        <div id="alphaVolumeContent" class="card-content">
           <div class="flex justify-between items-center mb-4">
-            <p id="lastUp" class="last-up" style="margin-bottom: 0"></p>
-            <div class="toggle-container" style="margin-bottom: 0">
-              <input type="checkbox" id="onlyNew" checked />
-              <label for="onlyNew">
-                <span class="custom-checkbox-box">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    stroke="currentColor">
-                    <path
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      d="M4.5 12.75l6 6 9-13.5" />
-                  </svg>
-                </span>
-                <span data-translate="onlyNewCheckbox"></span>
-              </label>
+            <p id="lastUp" class="last-up" style="margin-bottom: 0;"></p>
+            <div class="toggle-container" style="margin-bottom: 0;">
+                <input type="checkbox" id="onlyNew" checked />
+                <label for="onlyNew">
+                    <span class="custom-checkbox-box">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+                        </svg>
+                    </span>
+                    <span data-translate="onlyNewCheckbox"></span>
+                </label>
             </div>
           </div>
           <div id="bar">
             <div id="bar-left">
-              <input
-                id="search"
-                type="search"
-                data-translate-placeholder="searchPlaceholder" />
-              <button
-                id="refreshBtn"
-                class="btn"
-                data-translate="refreshButton">
-                <span id="progress" class="badge">0%</span>
+              <input id="search" type="search" data-translate-placeholder="searchPlaceholder">
+              <button id="refreshBtn" class="btn">
+                  <i data-lucide="rotate-cw" id="refreshIcon" class="w-4 h-4"></i>
+                  <span data-translate="refreshButton">Refresh Data</span>
+                  <span id="progress" class="badge">0%</span>
               </button>
             </div>
           </div>
@@ -2152,32 +876,18 @@
             <table id="tokenTable">
               <thead>
                 <tr>
-                  <th style="width: 26px"></th>
+                  <th style="width:26px"></th>
                   <th data-translate="tableHeaderRank"></th>
                   <th data-translate="tableHeaderToken"></th>
                   <th id="thPrice" data-translate="tableHeaderPrice"></th>
-                  <th
-                    id="thVol24h"
-                    class="sortable"
-                    data-key="vol24h"
-                    data-translate="tableHeaderVol24h"></th>
+                  <th id="thVol24h" class="sortable" data-key="vol24h" data-translate="tableHeaderVol24h"></th>
                   <th data-translate="tableHeaderChange24h"></th>
-                  <th
-                    id="thToday"
-                    class="sortable"
-                    data-key="todayQV"
-                    data-translate="tableHeaderTodayVol"></th>
-                  <th
-                    id="thPrev"
-                    class="sortable"
-                    data-key="prevQV"
-                    data-translate="tableHeaderPrevVol"></th>
+                  <th id="thToday" class="sortable" data-key="todayQV" data-translate="tableHeaderTodayVol"></th>
+                  <th id="thPrev" class="sortable" data-key="prevQV" data-translate="tableHeaderPrevVol"></th>
                 </tr>
               </thead>
               <tbody>
-                <tr>
-                  <td colspan="8" data-translate="loadingText"></td>
-                </tr>
+                <tr><td colspan="8" data-translate="loadingText"></td></tr>
               </tbody>
             </table>
           </div>
@@ -2206,8 +916,7 @@
           guideStep5:
             "<strong>Note:</strong> This simulator is for informational and entertainment purposes only and does not constitute financial advice.",
           guideStep6: "",
-          guideStep7:
-            "<strong>Volume Calc:</strong> Input your investment per trade and target points. Select a bonus (2x for other chains or 4x for BSC) to see the required trades and total volume.",
+          guideStep7: "<strong>Volume Calc:</strong> Input your investment per trade and target points. Select a bonus (2x for other chains or 4x for BSC) to see the required trades and total volume.",
           fixedDailyScoreLabel: "Fixed Daily Score",
           totalDaysLabel: "Total Days",
           rollingWindowLabel: "Rolling Window (days)",
@@ -2224,8 +933,7 @@
           otherChainToggleLabel: "Other Chain (2x)",
           bscChainToggleLabel: "BSC (4x)",
           notNewTokenToggleLabel: "Not New (1x)",
-          bonusRemark:
-            "Note: 2x and 4x bonuses only apply to tokens listed in the last 30 days.",
+          bonusRemark: "Note: 2x and 4x bonuses only apply to tokens listed in the last 30 days.",
           bonusSelectionLabel: "Bonus Option",
           volCalcMsg1: "Target:",
           pointsUnit: "points",
@@ -2261,7 +969,7 @@
           alphaVolumeTitle: "Alpha Volume Board",
           lastUpdated: "Last Updated: {time}",
           searchPlaceholder: "🔍 Filter by Token Name / Symbol…",
-          refreshButton: "⟳ Refresh Data",
+          refreshButton: "Refresh Data",
           onlyNewCheckbox: "Only show tokens listed in last 30 days",
           tableHeaderRank: "#",
           tableHeaderToken: "Token",
@@ -2287,8 +995,7 @@
           guideStep5:
             "<strong>កំណត់ចំណាំ៖</strong> កម្មវិធីគណនាធ្វើនេះគឺសម្រាប់គោលបំណងផ្តល់ព័ត៌មាន និងការកម្សាន្តតែប៉ុណ្ណោះ ហើយមិនមែនជាដំបូន្មានផ្នែកហិរញ្ញវត្ថុទេ។",
           guideStep6: "",
-          guideStep7:
-            "<strong>កម្មវិធីគណនាបរិមាណ៖</strong> បញ្ចូលការវិនិយោគរបស់អ្នកក្នុងមួយការជួញដូរ និងពិន្ទុគោលដៅ។ ជ្រើសរើសប្រាក់រង្វាន់ (2ដងសម្រាប់បណ្តាញផ្សេងទៀត ឬ 4ដងសម្រាប់ BSC) ដើម្បីមើលការជួញដូរដែលត្រូវការ និងបរិមាណសរុប។",
+          guideStep7: "<strong>កម្មវិធីគណនាបរិមាណ៖</strong> បញ្ចូលការវិនិយោគរបស់អ្នកក្នុងមួយការជួញដូរ និងពិន្ទុគោលដៅ។ ជ្រើសរើសប្រាក់រង្វាន់ (2ដងសម្រាប់បណ្តាញផ្សេងទៀត ឬ 4ដងសម្រាប់ BSC) ដើម្បីមើលការជួញដូរដែលត្រូវការ និងបរិមាណសរុប។",
           fixedDailyScoreLabel: "ពិន្ទុថេរប្រចាំថ្ងៃ",
           totalDaysLabel: "ចំនួនថ្ងៃសរុប",
           rollingWindowLabel: "វិលត្រលប់ (ថ្ងៃ)",
@@ -2305,14 +1012,12 @@
           otherChainToggleLabel: "បណ្តាញផ្សេងទៀត (x2)",
           bscChainToggleLabel: "BSC (x4)",
           notNewTokenToggleLabel: "មិនថ្មី (x1)",
-          bonusRemark:
-            "ចំណាំ៖ ប្រាក់រង្វាន់ 2x និង 4x គឺសម្រាប់តែថូខឹនដែលបានចុះបញ្ជីក្នុងរយៈពេល 30 ថ្ងៃចុងក្រោយប៉ុណ្ណោះ។",
+          bonusRemark: "ចំណាំ៖ ប្រាក់រង្វាន់ 2x និង 4x គឺសម្រាប់តែថូខឹនដែលបានចុះបញ្ជីក្នុងរយៈពេល 30 ថ្ងៃចុងក្រោយប៉ុណ្ណោះ។",
           bonusSelectionLabel: "ជម្រើសប្រាក់រង្វាន់",
           volCalcMsg1: "គោលដៅ៖",
           pointsUnit: "ពិន្ទុ",
           volCalcMsg2: "បរិមាណការជួញដូរស្ដង់ដារសម្រាប់ពិន្ទុនេះ៖",
-          otherChainBonusMsgLabel:
-            "ប្រាក់រង្វាន់បណ្តាញផ្សេងទៀត - បរិមាណមានប្រសិទ្ធភាព៖",
+          otherChainBonusMsgLabel: "ប្រាក់រង្វាន់បណ្តាញផ្សេងទៀត - បរិមាណមានប្រសិទ្ធភាព៖",
           bscBonusMsgLabel: "ប្រាក់រង្វាន់ BSC - បរិមាណមានប្រសិទ្ធភាព៖",
           volCalcMsg3: "ការវិនិយោគក្នុងមួយការជួញដូរម្តង៖",
           volCalcMsg4: "ចំនួនការជួញដូរដែលត្រូវការ (ប្រហាក់ប្រហែល)៖",
@@ -2344,7 +1049,7 @@
           alphaVolumeTitle: "តារាងបរិមាណអាល់ហ្វា",
           lastUpdated: "បានធ្វើបច្ចុប្បន្នភាពចុងក្រោយ៖ {time}",
           searchPlaceholder: "🔍 តម្រងតាមឈ្មោះ / និមិត្តសញ្ញា…",
-          refreshButton: "⟳ ផ្ទុកទិន្នន័យឡើងវិញ",
+          refreshButton: "ផ្ទុកទិន្នន័យឡើងវិញ",
           onlyNewCheckbox: "បង្ហាញតែថូខឹនដែលបានចុះក្នុងរយៈពេល 30 ថ្ងៃចុងក្រោយ",
           tableHeaderRank: "#",
           tableHeaderToken: "ថូខឹន",
@@ -2393,7 +1098,7 @@
       const darkModeToggle = document.getElementById("darkModeToggle");
       const twitterButton = document.getElementById("twitterButton");
       const bodyEl = document.body;
-
+      
       // DOM Elements for Volume Points Calculator
       const initialInvestmentVolCalcEl = document.getElementById(
         "initialInvestmentVolCalc"
@@ -2414,23 +1119,15 @@
       const standardVolumeDisplayVEl = document.getElementById(
         "standardVolumeDisplayV"
       );
-      const otherChainBonusResultItemEl = document.getElementById(
-        "otherChainBonusResultItem"
-      );
-      const bscBonusResultItemEl =
-        document.getElementById("bscBonusResultItem");
+      const otherChainBonusResultItemEl = document.getElementById("otherChainBonusResultItem");
+      const bscBonusResultItemEl = document.getElementById("bscBonusResultItem");
 
-      const effectiveOtherChainVolumeDisplayVEl = document.getElementById(
-        "effectiveOtherChainVolumeDisplayV"
-      );
-      const effectiveBscVolumeDisplayVEl = document.getElementById(
-        "effectiveBscVolumeDisplayV"
-      );
+      const effectiveOtherChainVolumeDisplayVEl = document.getElementById("effectiveOtherChainVolumeDisplayV");
+      const effectiveBscVolumeDisplayVEl = document.getElementById("effectiveBscVolumeDisplayV");
       const investmentPerTradeDisplayVEl = document.getElementById(
         "investmentPerTradeDisplayV"
       );
-      const tradesNeededResultEl =
-        document.getElementById("tradesNeededResult");
+      const tradesNeededResultEl = document.getElementById("tradesNeededResult");
       const totalAchievedVolumeDisplayVEl = document.getElementById(
         "totalAchievedVolumeDisplayV"
       );
@@ -2469,9 +1166,9 @@
           });
         }
       }
-
+      
       const bscIconSVG = `<svg class="bsc-icon-bonus" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="currentColor"><g clip-path="url(#clip0_5610_132428)"><path d="M7.37207 11.751L8.01953 10.6709H9.61914L8.19531 12.8076L9.65137 14.999H8.01953L7.34766 13.8711L6.66797 14.999H5.06738L6.52344 12.8232L5.09961 10.6709H6.73145L7.37207 11.751ZM14.292 12.751H15.0039V13.9111H14.292V14.999H12.7959V13.9111H10.0762L9.82812 12.8154L12.7314 9.35938H14.292V12.751ZM11.4521 12.7598H12.7959V11.1436L11.4521 12.7598ZM6.33691 1.06641C9.25713 1.06641 11.6034 3.48064 11.6035 6.43164C11.6035 7.13375 11.4705 7.80634 11.2285 8.42285C11.1585 8.60111 11.0798 8.77514 10.9922 8.94336C10.8391 9.23715 10.4765 9.35130 10.1826 9.19824C9.88877 9.04515 9.77466 8.68253 9.92773 8.38867C9.99581 8.25796 10.0569 8.12292 10.1113 7.98438C10.2993 7.50559 10.4033 6.98168 10.4033 6.43164C10.4032 4.11956 8.57088 2.26660 6.33691 2.26660C4.10309 2.26678 2.27165 4.11967 2.27148 6.43164C2.27157 7.71656 2.83807 8.86268 3.72754 9.62598C3.97903 9.84172 4.00774 10.2212 3.79199 10.4727C3.57625 10.7236 3.19859 10.7525 2.94727 10.5371C1.79931 9.55232 1.0704 8.07674 1.07031 6.43164C1.07048 3.48075 3.41685 1.06658 6.33691 1.06641ZM5.54102 4C6.17511 4 6.55894 4.30508 6.83301 4.64355V4.09863H8.32129V6.94043C8.3214 7.27051 8.46233 7.39453 8.74414 7.39453C8.82242 7.39452 8.909 7.38565 9.00293 7.36914V8.50098C8.81506 8.55877 8.53282 8.63275 8.21191 8.63281C7.60891 8.63281 7.22504 8.40144 7.04492 7.93066C6.73167 8.38492 6.26913 8.66602 5.61914 8.66602C4.53071 8.66589 3.66895 7.78225 3.66895 6.35352V6.33691C3.66903 4.88345 4.53869 4.00003 5.54102 4ZM5.99512 5.30469C5.52539 5.30478 5.12611 5.72588 5.12598 6.32031V6.33691C5.12598 6.93151 5.52531 7.35245 5.99512 7.35254C6.48065 7.35254 6.86426 6.93157 6.86426 6.33691V6.32031C6.86413 5.72581 6.48057 5.30469 5.99512 5.30469Z" fill="currentColor"></path></g><defs><clipPath id="clip0_5610_132428"><rect width="15.9992" height="15.9992" fill="white"></rect></clipPath></defs></svg>`;
-
+      
       function updateUIText() {
         document.querySelectorAll("[data-translate]").forEach((element) => {
           const key = element.getAttribute("data-translate");
@@ -2480,38 +1177,28 @@
 
           if (translationExists) {
             let translationText = translations[currentLanguage][key];
-
-            if (key === "bscChainToggleLabel") {
-              translationText =
-                currentLanguage === "km"
-                  ? `ជួញដូរលើ BSC ${bscIconSVG} (ពិន្ទុ x 4)`
-                  : `Trade on BSC ${bscIconSVG} (Point x 4)`;
-              element.innerHTML = translationText;
-            } else if (key === "notNewTokenToggleLabel") {
-              element.textContent =
-                currentLanguage === "km" ? "មិនថ្មី (x1)" : "Not New (1x)";
-            } else if (key === "otherChainToggleLabel") {
-              element.textContent =
-                currentLanguage === "km"
-                  ? "បណ្តាញផ្សេងទៀត (x2)"
-                  : "Other Chain (2x)";
+            
+            if (key === 'bscChainToggleLabel') {
+                 translationText = currentLanguage === 'km' ? `ជួញដូរលើ BSC ${bscIconSVG} (ពិន្ទុ x 4)` : `Trade on BSC ${bscIconSVG} (Point x 4)`;
+                 element.innerHTML = translationText;
+            } else if (key === 'notNewTokenToggleLabel') {
+                 element.textContent = currentLanguage === 'km' ? 'មិនថ្មី (x1)' : 'Not New (1x)';
+            } else if (key === 'otherChainToggleLabel') {
+                 element.textContent = currentLanguage === 'km' ? 'បណ្តាញផ្សេងទៀត (x2)' : 'Other Chain (2x)';
             } else if (element.id === "languageToggleButton") {
               const textSpan = element.querySelector("span");
               if (textSpan) {
                 textSpan.textContent = translationText;
               }
             } else if (
-              element.classList.contains("slippage-badge") ||
-              element.classList.contains("wallet-badge") ||
-              element.classList.contains("token-swap-additional-info")
-            ) {
-              element.innerHTML = translationText;
-            } else if (
               element.tagName === "LI" &&
               element.parentElement &&
               element.parentElement.id === "guideList"
             ) {
-              if (translationText.trim() === "" && key === "guideStep6") {
+              if (
+                translationText.trim() === "" &&
+                (key === "guideStep6")
+              ) {
                 element.style.display = "none";
               } else {
                 element.innerHTML = translationText;
@@ -2538,24 +1225,20 @@
             element.tagName === "LI" &&
             element.parentElement &&
             element.parentElement.id === "guideList" &&
-            key === "guideStep6"
+            (key === "guideStep6")
           ) {
             element.style.display = "none";
           }
         });
-
+        
         // Update placeholders
-        document
-          .querySelectorAll("[data-translate-placeholder]")
-          .forEach((element) => {
+        document.querySelectorAll("[data-translate-placeholder]").forEach(element => {
             const key = element.getAttribute("data-translate-placeholder");
-            if (
-              translations[currentLanguage] &&
-              translations[currentLanguage][key]
-            ) {
-              element.placeholder = translations[currentLanguage][key];
+            if (translations[currentLanguage] && translations[currentLanguage][key]) {
+                element.placeholder = translations[currentLanguage][key];
             }
-          });
+        });
+
       }
 
       function toggleLanguage() {
@@ -2606,7 +1289,7 @@
           }
         }
         if (alphaVolumeState.rows.length > 0) {
-          reloadAllAlphaVolume(false); // Rerender table with new language without fetching data
+            reloadAllAlphaVolume(false); // Rerender table with new language without fetching data
         }
       }
 
@@ -2618,12 +1301,6 @@
       }
 
       languageToggleButton.addEventListener("click", toggleLanguage);
-
-      darkModeToggle.addEventListener("click", () => {
-        isDarkMode = !isDarkMode;
-        bodyEl.classList.toggle("dark-mode", isDarkMode);
-        setDarkModeIcon();
-      });
 
       simulateButtonEl.addEventListener("click", runSimulation);
 
@@ -2653,9 +1330,9 @@
       function runSimulation() {
         clearError();
         resultsTableBodyEl.innerHTML = "";
-
-        const alphaSimCard = document.getElementById("alphaScoreSimulatorCard");
-
+        
+        const alphaSimCard = document.getElementById('alphaScoreSimulatorCard');
+        
         summaryCardEl.classList.add("hidden");
         resultsCardEl.classList.add("hidden");
 
@@ -2724,24 +1401,24 @@
 
           const tr = document.createElement("tr");
           tr.innerHTML = `
-                                <td class="text-center">${currentDayNumber}</td>
-                                <td class="text-center">${
-                                  dailyScoresEarned[dayIndex]
-                                }</td>
-                                <td class="text-center">${scoreForCheck.toFixed(
-                                  0
-                                )}</td> 
-                                <td class="text-center">${
-                                  claimedToday ? "✅" : "❌"
-                                }</td>
-                                <td class="text-center">${consumedForTableDisplay}</td>
-                                <td class="text-center">${runningTotalReward.toFixed(
-                                  2
-                                )}</td> 
-                                <td>Day ${
-                                  windowStartDayIndex + 1
-                                } ~ Day ${currentDayNumber}</td>
-                            `;
+                                  <td class="text-center">${currentDayNumber}</td>
+                                  <td class="text-center">${
+                                    dailyScoresEarned[dayIndex]
+                                  }</td>
+                                  <td class="text-center">${scoreForCheck.toFixed(
+                                    0
+                                  )}</td>
+                                  <td class="text-center">${
+                                    claimedToday ? "✅" : "❌"
+                                  }</td>
+                                  <td class="text-center">${consumedForTableDisplay}</td>
+                                  <td class="text-center">${runningTotalReward.toFixed(
+                                    2
+                                  )}</td>
+                                  <td>Day ${
+                                    windowStartDayIndex + 1
+                                  } ~ Day ${currentDayNumber}</td>
+                                `;
           resultsTableBodyEl.appendChild(tr);
         }
 
@@ -2754,16 +1431,16 @@
         ].summaryClaimedText
           .replace("{count}", runningClaimCount)
           .replace("{reward}", runningTotalReward.toFixed(2));
+        
+        alphaSimCard.insertAdjacentElement('afterend', resultsCardEl);
+        alphaSimCard.insertAdjacentElement('afterend', summaryCardEl);
 
-        alphaSimCard.insertAdjacentElement("afterend", resultsCardEl);
-        alphaSimCard.insertAdjacentElement("afterend", summaryCardEl);
 
         summaryCardEl.classList.remove("hidden");
         resultsCardEl.classList.remove("hidden");
-
+        
         lucide.createIcons();
 
-        if (disclaimerSectionEl) disclaimerSectionEl.classList.remove("hidden");
       }
 
       function calculateVolumeForPoints(points) {
@@ -2777,20 +1454,17 @@
           volumeCalcResultsEl.style.display = "none";
           otherChainBonusResultItemEl.style.display = "none";
           bscBonusResultItemEl.style.display = "none";
-          document.getElementById("investmentResultItem").style.display =
-            "none";
+          document.getElementById('investmentResultItem').style.display = 'flex';
 
           const initialInvestment = parseFloat(
             initialInvestmentVolCalcEl.value
           );
           const targetPoints = parseInt(targetVolumePointsCalcEl.value);
-          const activeBonusButton = document.querySelector(
-            "#bonusOptions .bonus-button.active"
-          );
-
+          const activeBonusButton = document.querySelector('#bonusOptions .bonus-button.active');
+          
           let bonusMultiplier = 1;
           if (activeBonusButton) {
-            bonusMultiplier = parseInt(activeBonusButton.dataset.multiplier);
+               bonusMultiplier = parseInt(activeBonusButton.dataset.multiplier);
           }
 
           const isOtherChainTrade = bonusMultiplier === 2;
@@ -2813,13 +1487,14 @@
 
           const standardTargetUSDVolume =
             calculateVolumeForPoints(targetPoints);
-          let adjustedTargetUSDVolume =
-            standardTargetUSDVolume / bonusMultiplier;
+          let adjustedTargetUSDVolume = standardTargetUSDVolume / bonusMultiplier;
 
           const numberOfTrades = Math.ceil(
             adjustedTargetUSDVolume / initialInvestment
           );
           const totalAchievedVolume = numberOfTrades * initialInvestment;
+          
+          investmentPerTradeDisplayVEl.textContent = initialInvestment.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 
           volumeCalcResultsEl.dataset.lastCalc = JSON.stringify({
             targetPoints,
@@ -2838,9 +1513,9 @@
               minimumFractionDigits: 2,
               maximumFractionDigits: 2,
             });
-
+          
           tradesNeededResultEl.innerHTML = `<strong class="trades-needed-highlight">${numberOfTrades}</strong> <span class="trades-needed-highlight" data-translate="tradesUnit">${translations[currentLanguage].tradesUnit}</span>`;
-
+          
           totalAchievedVolumeDisplayVEl.textContent =
             totalAchievedVolume.toLocaleString(undefined, {
               minimumFractionDigits: 2,
@@ -2848,21 +1523,21 @@
             });
 
           if (isBscTrade) {
-            effectiveBscVolumeDisplayVEl.textContent =
-              adjustedTargetUSDVolume.toLocaleString(undefined, {
-                minimumFractionDigits: 2,
-                maximumFractionDigits: 2,
-              });
-            bscBonusResultItemEl.style.display = "flex";
+              effectiveBscVolumeDisplayVEl.textContent =
+               adjustedTargetUSDVolume.toLocaleString(undefined, {
+                  minimumFractionDigits: 2,
+                  maximumFractionDigits: 2,
+                });
+              bscBonusResultItemEl.style.display = "flex";
           } else if (isOtherChainTrade) {
-            effectiveOtherChainVolumeDisplayVEl.textContent =
-              adjustedTargetUSDVolume.toLocaleString(undefined, {
-                minimumFractionDigits: 2,
-                maximumFractionDigits: 2,
-              });
-            otherChainBonusResultItemEl.style.display = "flex";
+              effectiveOtherChainVolumeDisplayVEl.textContent =
+               adjustedTargetUSDVolume.toLocaleString(undefined, {
+                  minimumFractionDigits: 2,
+                  maximumFractionDigits: 2,
+                });
+              otherChainBonusResultItemEl.style.display = "flex";
           }
-
+          
           volumeCalcResultsEl.style.display = "block";
           updateUIText();
         });
@@ -2870,390 +1545,267 @@
 
       /*--- Alpha Volume Script START ---*/
       const alphaVolumeState = {
-        rows: [],
-        filter: "",
-        sortKey: "vol24h",
-        sortDir: "desc",
-        showNewOnly: true,
-        boundary: 0,
+          rows: [],
+          filter: '',
+          sortKey: 'vol24h',
+          sortDir: 'desc',
+          showNewOnly: true,
+          boundary: 0
       };
 
-      const av = {
-        // Alpha Volume DOM elements
-        tbody: document.querySelector("#tokenTable tbody"),
-        refreshBtn: document.getElementById("refreshBtn"),
-        progressEl: document.getElementById("progress"),
-        lastUpEl: document.getElementById("lastUp"),
-        thToday: document.getElementById("thToday"),
-        thPrev: document.getElementById("thPrev"),
-        toast: document.getElementById("toast"),
-        search: document.getElementById("search"),
-        onlyNew: document.getElementById("onlyNew"),
+      const av = { // Alpha Volume DOM elements
+          tbody: document.querySelector('#tokenTable tbody'),
+          refreshBtn: document.getElementById('refreshBtn'),
+          progressEl: document.getElementById('progress'),
+          lastUpEl: document.getElementById('lastUp'),
+          thToday: document.getElementById('thToday'),
+          thPrev: document.getElementById('thPrev'),
+          toast: document.getElementById('toast'),
+          search: document.getElementById('search'),
+          onlyNew: document.getElementById('onlyNew')
       };
 
-      const LIST_API =
-        "https://www.binance.com/bapi/defi/v1/public/wallet-direct/buw/wallet/cex/alpha/all/token/list";
-      const K_API =
-        "https://www.binance.com/bapi/defi/v1/public/alpha-trade/klines";
-      const nf0 = new Intl.NumberFormat("en-US", {maximumFractionDigits: 0});
-      const nf2 = new Intl.NumberFormat("en-US", {
-        minimumFractionDigits: 2,
-        maximumFractionDigits: 2,
-      });
-      const FAV_KEY = "alphaFavs",
-        CONCURRENCY = 5;
-      const THIRTY_DAYS = 30 * 24 * 60 * 60 * 1000;
+      const LIST_API='https://www.binance.com/bapi/defi/v1/public/wallet-direct/buw/wallet/cex/alpha/all/token/list';
+      const K_API ='https://www.binance.com/bapi/defi/v1/public/alpha-trade/klines';
+      const nf0=new Intl.NumberFormat('en-US',{maximumFractionDigits:0});
+      const nf2=new Intl.NumberFormat('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+      const FAV_KEY='alphaFavs',CONCURRENCY=5;
+      const THIRTY_DAYS = 30*24*60*60*1000;
+      
+      const fmtShort=ts=>new Intl.DateTimeFormat('en-US', { timeZone:'Asia/Phnom_Penh',hour12:false,month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit' }).format(new Date(ts)).replace(/\//g,'-');
+      const fmtFull=ts=>new Intl.DateTimeFormat('en-US', { timeZone:'Asia/Phnom_Penh',hour12:false,year:'numeric',month:'2-digit',day:'2-digit', hour:'2-digit',minute:'2-digit',second:'2-digit' }).format(new Date(ts)).replace(/\//g,'-');
+      const nearest8UTC=()=>{ const n=new Date(),b=new Date(); b.setHours(8,0,0,0); if(n<b)b.setDate(b.getDate()-1); return b.getTime(); };
 
-      const fmtShort = (ts) =>
-        new Intl.DateTimeFormat("en-US", {
-          timeZone: "Asia/Phnom_Penh",
-          hour12: false,
-          month: "2-digit",
-          day: "2-digit",
-          hour: "2-digit",
-          minute: "2-digit",
-        })
-          .format(new Date(ts))
-          .replace(/\//g, "-");
-      const fmtFull = (ts) =>
-        new Intl.DateTimeFormat("en-US", {
-          timeZone: "Asia/Phnom_Penh",
-          hour12: false,
-          year: "numeric",
-          month: "2-digit",
-          day: "2-digit",
-          hour: "2-digit",
-          minute: "2-digit",
-          second: "2-digit",
-        })
-          .format(new Date(ts))
-          .replace(/\//g, "-");
-      const nearest8UTC = () => {
-        const n = new Date(),
-          b = new Date();
-        b.setHours(8, 0, 0, 0);
-        if (n < b) b.setDate(b.getDate() - 1);
-        return b.getTime();
-      };
-
-      function showToast(msgKey) {
+      function showToast(msgKey){
         const msg = translations[currentLanguage][msgKey] || msgKey;
-        av.toast.textContent = msg;
-        av.toast.style.opacity = "1";
-        setTimeout(() => (av.toast.style.opacity = "0"), 3000);
+        av.toast.textContent=msg;
+        av.toast.classList.add('show');
+        setTimeout(()=>av.toast.classList.remove('show'),3000);
+      }
+      
+      function pLimit(n){
+        const q=[];let run=0;
+        const next=()=>{if(run>=n||!q.length)return;run++;q.shift()().finally(()=>{run--;next();});};
+        return fn=>new Promise(res=>{q.push(()=>fn().then(res));next();});
       }
 
-      function pLimit(n) {
-        const q = [];
-        let run = 0;
-        const next = () => {
-          if (run >= n || !q.length) return;
-          run++;
-          q.shift()().finally(() => {
-            run--;
-            next();
-          });
-        };
-        return (fn) =>
-          new Promise((res) => {
-            q.push(() => fn().then(res));
-            next();
-          });
+      const limit=pLimit(CONCURRENCY);
+
+      async function qv(sym,start,end){
+        if(start>=end)return 0;
+        const url=`${K_API}?symbol=${sym}&interval=1h&startTime=${start}&endTime=${end}&limit=1500`;
+        try{
+          const {data=[]}=await fetch(url).then(r=>r.json());
+          return data.reduce((s,k)=>s+parseFloat(k[7]),0);
+        }catch{return 0;}
       }
 
-      const limit = pLimit(CONCURRENCY);
-
-      async function qv(sym, start, end) {
-        if (start >= end) return 0;
-        const url = `${K_API}?symbol=${sym}&interval=1h&startTime=${start}&endTime=${end}&limit=1500`;
-        try {
-          const {data = []} = await fetch(url).then((r) => r.json());
-          return data.reduce((s, k) => s + parseFloat(k[7]), 0);
-        } catch {
-          return 0;
-        }
+      async function fillQVAll(list,today8,yest8,endTs){
+        let done=0,total=list.length;
+        av.progressEl.style.display='inline-block';
+        await Promise.all(list.map(r=>limit(async()=>{
+          [r.todayQV,r.prevQV]=await Promise.all([
+            qv(r.sym,today8,endTs),
+            qv(r.sym,yest8,today8-1)
+          ]);
+          av.progressEl.textContent=`${Math.floor(++done/total*100)}%`;
+        })));
+        av.progressEl.style.display='none';
       }
-
-      async function fillQVAll(list, today8, yest8, endTs) {
-        let done = 0,
-          total = list.length;
-        av.progressEl.style.display = "inline-block";
-        await Promise.all(
-          list.map((r) =>
-            limit(async () => {
-              [r.todayQV, r.prevQV] = await Promise.all([
-                qv(r.sym, today8, endTs),
-                qv(r.sym, yest8, today8 - 1),
-              ]);
-              av.progressEl.textContent = `${Math.floor(
-                (++done / total) * 100
-              )}%`;
-            })
-          )
-        );
-        av.progressEl.style.display = "none";
-      }
-      const favs = () => JSON.parse(localStorage.getItem(FAV_KEY) || "[]");
-      function toggleFav(sym) {
-        const f = favs();
-        const i = f.indexOf(sym);
-        i > -1 ? f.splice(i, 1) : f.push(sym);
-        localStorage.setItem(FAV_KEY, JSON.stringify(f));
-        showToast(i > -1 ? "toastFavRemoved" : "toastFavAdded");
+      const favs=()=>JSON.parse(localStorage.getItem(FAV_KEY)||'[]');
+      function toggleFav(sym){
+        const f=favs();const i=f.indexOf(sym);
+        i>-1?f.splice(i,1):f.push(sym);
+        localStorage.setItem(FAV_KEY,JSON.stringify(f));
+        showToast(i>-1?'toastFavRemoved':'toastFavAdded');
         renderAlphaVolume();
       }
 
-      async function fetchList() {
-        const resp = await fetch(LIST_API);
-        if (!resp.ok) throw new Error("LIST_API Error");
-        const {data = []} = await resp.json();
+      async function fetchList(){
+        const resp=await fetch(LIST_API);
+        if(!resp.ok)throw new Error('LIST_API Error');
+        const {data=[]}=await resp.json();
         return data
-          .filter((t) => +t.volume24h > 0)
-          .map((t) => {
+          .filter(t=>+t.volume24h>0)
+          .map(t=>{
             const raw = Number(t.listingTime || 0);
-            const ltMs = raw ? (raw < 1e12 ? raw * 1000 : raw) : 0;
-            const isNew = ltMs ? Date.now() - ltMs <= THIRTY_DAYS : false;
+            const ltMs = raw ? (raw < 1e12 ? raw*1000 : raw) : 0;
+            const isNew = ltMs ? (Date.now() - ltMs) <= THIRTY_DAYS : false;
             return {
-              price: +t.price,
-              vol24h: +t.volume24h,
-              chg: +t.percentChange24h,
-              symbol: t.symbol,
-              icon: t.iconUrl,
-              sym: `${t.alphaId}USDT`,
-              todayQV: 0,
-              prevQV: 0,
-              listingTime: ltMs,
-              listingTimeFmt: ltMs ? fmtFull(ltMs) : "",
-              isNew,
+              price:+t.price, vol24h:+t.volume24h, chg:+t.percentChange24h,
+              symbol:t.symbol, icon:t.iconUrl, sym:`${t.alphaId}USDT`,
+              todayQV:0, prevQV:0, listingTime: ltMs,
+              listingTimeFmt: ltMs ? fmtFull(ltMs) : '', isNew
             };
           });
       }
 
-      function sortRows(arr) {
-        const {sortKey, sortDir} = alphaVolumeState;
-        return [...arr].sort((a, b) =>
-          sortDir === "desc" ? b[sortKey] - a[sortKey] : a[sortKey] - b[sortKey]
-        );
+      function sortRows(arr){
+        const { sortKey, sortDir } = alphaVolumeState;
+        return [...arr].sort((a,b)=>sortDir==='desc'?b[sortKey]-a[sortKey]:a[sortKey]-b[sortKey]);
       }
-      function updateSortIcons() {
-        document
-          .querySelectorAll("#alphaVolumeCard th.sortable")
-          .forEach((th) => {
-            th.classList.remove("asc", "desc");
-            if (th.dataset.key === alphaVolumeState.sortKey)
-              th.classList.add(alphaVolumeState.sortDir);
-          });
+      function updateSortIcons(){
+        document.querySelectorAll('#alphaVolumeCard th.sortable').forEach(th=>{
+          th.classList.remove('asc','desc');
+          if(th.dataset.key===alphaVolumeState.sortKey)th.classList.add(alphaVolumeState.sortDir);
+        });
       }
 
-      function renderAlphaVolume() {
-        const {rows, filter, showNewOnly} = alphaVolumeState;
-        const favSet = new Set(favs());
-        const filtered = rows.filter((r) => {
-          const matched =
-            r.symbol.toLowerCase().includes(filter) ||
-            r.sym.toLowerCase().includes(filter);
+      function renderAlphaVolume(){
+        const { rows, filter, showNewOnly } = alphaVolumeState;
+        const favSet=new Set(favs());
+        const filtered=rows.filter(r=>{
+          const matched = r.symbol.toLowerCase().includes(filter)||r.sym.toLowerCase().includes(filter);
           const newOk = !showNewOnly || r.isNew;
           return matched && newOk;
         });
-        const sorted = sortRows(filtered);
-        const display = [
-          ...sorted.filter((x) => favSet.has(x.sym)),
-          ...sorted.filter((x) => !favSet.has(x.sym)),
-        ];
+        const sorted=sortRows(filtered);
+        const display=[...sorted.filter(x=>favSet.has(x.sym)),...sorted.filter(x=>!favSet.has(x.sym))];
 
-        if (display.length === 0) {
-          av.tbody.innerHTML = `<tr><td colspan="8">${translations[currentLanguage].loadingText}</td></tr>`;
-          return;
+        if (display.length === 0 && rows.length > 0) { // Handle case where filter yields no results
+            av.tbody.innerHTML = `<tr><td colspan="8" style="text-align:center; padding: 2rem;">No tokens match your filter.</td></tr>`;
+            return;
         }
-
+        if (display.length === 0) {
+            av.tbody.innerHTML = `<tr><td colspan="8" style="text-align:center; padding: 2rem;">${translations[currentLanguage].loadingText}</td></tr>`;
+            return;
+        }
+        
         const newIconSVG = `<svg class="new-token-icon" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="currentColor"><g clip-path="url(#clip0_5610_132428)"><path d="M7.37207 11.751L8.01953 10.6709H9.61914L8.19531 12.8076L9.65137 14.999H8.01953L7.34766 13.8711L6.66797 14.999H5.06738L6.52344 12.8232L5.09961 10.6709H6.73145L7.37207 11.751ZM14.292 12.751H15.0039V13.9111H14.292V14.999H12.7959V13.9111H10.0762L9.82812 12.8154L12.7314 9.35938H14.292V12.751ZM11.4521 12.7598H12.7959V11.1436L11.4521 12.7598ZM6.33691 1.06641C9.25713 1.06641 11.6034 3.48064 11.6035 6.43164C11.6035 7.13375 11.4705 7.80634 11.2285 8.42285C11.1585 8.60111 11.0798 8.77514 10.9922 8.94336C10.8391 9.23715 10.4765 9.35130 10.1826 9.19824C9.88877 9.04515 9.77466 8.68253 9.92773 8.38867C9.99581 8.25796 10.0569 8.12292 10.1113 7.98438C10.2993 7.50559 10.4033 6.98168 10.4033 6.43164C10.4032 4.11956 8.57088 2.26660 6.33691 2.26660C4.10309 2.26678 2.27165 4.11967 2.27148 6.43164C2.27157 7.71656 2.83807 8.86268 3.72754 9.62598C3.97903 9.84172 4.00774 10.2212 3.79199 10.4727C3.57625 10.7236 3.19859 10.7525 2.94727 10.5371C1.79931 9.55232 1.0704 8.07674 1.07031 6.43164C1.07048 3.48075 3.41685 1.06658 6.33691 1.06641ZM5.54102 4C6.17511 4 6.55894 4.30508 6.83301 4.64355V4.09863H8.32129V6.94043C8.3214 7.27051 8.46233 7.39453 8.74414 7.39453C8.82242 7.39452 8.909 7.38565 9.00293 7.36914V8.50098C8.81506 8.55877 8.53282 8.63275 8.21191 8.63281C7.60891 8.63281 7.22504 8.40144 7.04492 7.93066C6.73167 8.38492 6.26913 8.66602 5.61914 8.66602C4.53071 8.66589 3.66895 7.78225 3.66895 6.35352V6.33691C3.66903 4.88345 4.53869 4.00003 5.54102 4ZM5.99512 5.30469C5.52539 5.30478 5.12611 5.72588 5.12598 6.32031V6.33691C5.12598 6.93151 5.52531 7.35245 5.99512 7.35254C6.48065 7.35254 6.86426 6.93157 6.86426 6.33691V6.32031C6.86413 5.72581 6.48057 5.30469 5.99512 5.30469Z" fill="currentColor"></path></g><defs><clipPath id="clip0_5610_132428"><rect width="15.9992" height="15.9992" fill="white"></rect></clipPath></defs></svg>`;
 
-        av.tbody.innerHTML = display
-          .map(
-            (t, i) => `
+        av.tbody.innerHTML=display.map((t,i)=>`
           <tr data-sym="${t.sym}">
-            <td class="star ${favSet.has(t.sym) ? "fav" : ""}">${
-              favSet.has(t.sym) ? "★" : "☆"
-            }</td>
-            <td>${i + 1}</td>
-            <td title="${
-              t.listingTimeFmt
-                ? "${translations[currentLanguage].tableHeaderToken}：" +
-                  t.listingTimeFmt
-                : ""
-            }">
-              <img class="logo" loading="lazy" src="${
-                t.icon
-              }" referrerpolicy="no-referrer" onerror="this.src='https://bin.bnbstatic.com/static/images/common/base-token-default.png'">
+            <td class="star ${favSet.has(t.sym)?'fav':''}">${favSet.has(t.sym)?'★':'☆'}</td>
+            <td>${i+1}</td>
+            <td title="${t.listingTimeFmt ? ('Listed: '+t.listingTimeFmt) : ''}">
+              <img class="logo" loading="lazy" src="${t.icon}" referrerpolicy="no-referrer" onerror="this.src='https://bin.bnbstatic.com/static/images/common/base-token-default.png'">
               ${t.symbol}
-              ${
-                t.isNew
-                  ? `<span title="New: ${t.listingTimeFmt}">${newIconSVG}</span>`
-                  : ""
-              }
+              ${t.isNew ? `<span title="New: ${t.listingTimeFmt}">${newIconSVG}</span>` : ''}
             </td>
             <td>${nf2.format(t.price)}</td>
             <td>${nf0.format(t.vol24h)}</td>
-            <td class="${t.chg >= 0 ? "up" : "down"}">${t.chg.toFixed(2)}%</td>
-            <td>${t.todayQV ? nf0.format(t.todayQV) : "…"}</td>
-            <td>${t.prevQV ? nf0.format(t.prevQV) : "…"}</td>
+            <td class="${t.chg>=0?'up':'down'}">${t.chg.toFixed(2)}%</td>
+            <td>${t.todayQV?nf0.format(t.todayQV):'…'}</td>
+            <td>${t.prevQV?nf0.format(t.prevQV):'…'}</td>
           </tr>
-        `
-          )
-          .join("");
+        `).join('');
         updateSortIcons();
       }
 
-      async function reloadAllAlphaVolume(fetchData = true) {
-        av.refreshBtn.disabled = true;
-        av.progressEl.textContent = "0%";
-        const today8 = nearest8UTC(),
-          yest8 = today8 - 864e5,
-          endTs = Date.now();
+      async function reloadAllAlphaVolume(fetchData = true){
+        const refreshIcon = document.getElementById('refreshIcon');
+        if (refreshIcon) refreshIcon.classList.add('spinning');
+        
+        av.refreshBtn.disabled=true;
+        av.progressEl.textContent='0%';
+        const today8=nearest8UTC(),yest8=today8-864e5,endTs=Date.now();
 
         const todayText = translations[currentLanguage].tableHeaderTodayVol;
         const prevText = translations[currentLanguage].tableHeaderPrevVol;
-        av.thToday.innerHTML = `${todayText}<span class="subl">(${fmtShort(
-          today8
-        )}&nbsp;~&nbsp;${fmtShort(endTs)})</span>`;
-        av.thPrev.innerHTML = `${prevText}<span class="subl">(${fmtShort(
-          yest8
-        )}&nbsp;~&nbsp;${fmtShort(today8 - 1)})</span>`;
+        av.thToday.innerHTML=`${todayText}<span class="subl">(${fmtShort(today8)}&nbsp;~&nbsp;${fmtShort(endTs)})</span>`;
+        av.thPrev.innerHTML =`${prevText}<span class="subl">(${fmtShort(yest8)}&nbsp;~&nbsp;${fmtShort(today8-1)})</span>`;
 
-        try {
+        try{
           if (fetchData) {
-            alphaVolumeState.rows = await fetchList();
-            await fillQVAll(alphaVolumeState.rows, today8, yest8, endTs);
+            alphaVolumeState.rows=await fetchList();
+            await fillQVAll(alphaVolumeState.rows,today8,yest8,endTs);
           }
           renderAlphaVolume();
           const time = fmtFull(Date.now());
-          av.lastUpEl.textContent = translations[
-            currentLanguage
-          ].lastUpdated.replace("{time}", time);
+          av.lastUpEl.textContent = translations[currentLanguage].lastUpdated.replace('{time}', time);
           alphaVolumeState.boundary = today8;
-        } catch (e) {
+        }catch(e){
           console.error(e);
-          av.tbody.innerHTML = `<tr><td colspan="8">${translations[currentLanguage].loadFailedText}</td></tr>`;
-          showToast("loadFailedText");
-        } finally {
-          av.refreshBtn.disabled = false;
+          av.tbody.innerHTML=`<tr><td colspan="8">${translations[currentLanguage].loadFailedText}</td></tr>`;
+          showToast('loadFailedText');
+        }finally{
+          if (refreshIcon) refreshIcon.classList.remove('spinning');
+          av.refreshBtn.disabled=false;
         }
       }
 
       function functionToRunOnDOMLoad() {
-        /* --- Alpha Volume Listeners --- */
-        av.search.addEventListener("input", (e) => {
-          alphaVolumeState.filter = e.target.value.trim().toLowerCase();
-          renderAlphaVolume();
+        av.search.addEventListener('input',e=>{
+          alphaVolumeState.filter=e.target.value.trim().toLowerCase();renderAlphaVolume();
         });
-        av.tbody.addEventListener("click", (e) => {
-          const s = e.target.closest(".star");
-          if (s) {
-            s.classList.add("bounce");
-            setTimeout(() => s.classList.remove("bounce"), 150);
-            toggleFav(s.closest("tr").dataset.sym);
-          }
+        av.tbody.addEventListener('click',e=>{
+          const s=e.target.closest('.star');
+          if(s){s.classList.add('bounce');setTimeout(()=>s.classList.remove('bounce'),150);toggleFav(s.closest('tr').dataset.sym);}
         });
-        document
-          .querySelectorAll("#alphaVolumeCard th.sortable")
-          .forEach((th) => {
-            th.addEventListener("click", () => {
-              const key = th.dataset.key;
-              alphaVolumeState.sortDir =
-                alphaVolumeState.sortKey === key &&
-                alphaVolumeState.sortDir === "desc"
-                  ? "asc"
-                  : "desc";
-              alphaVolumeState.sortKey = key;
-              renderAlphaVolume();
-            });
+        document.querySelectorAll('#alphaVolumeCard th.sortable').forEach(th=>{
+          th.addEventListener('click',()=>{
+            const key=th.dataset.key;
+            alphaVolumeState.sortDir=(alphaVolumeState.sortKey===key&&alphaVolumeState.sortDir==='desc')?'asc':'desc';alphaVolumeState.sortKey=key;renderAlphaVolume();
           });
-        av.onlyNew.addEventListener("change", (e) => {
+        });
+        av.onlyNew.addEventListener('change', (e)=>{
           alphaVolumeState.showNewOnly = e.target.checked;
           renderAlphaVolume();
         });
-        av.refreshBtn.addEventListener("click", () =>
-          reloadAllAlphaVolume(true)
-        );
-
+        av.refreshBtn.addEventListener('click', () => reloadAllAlphaVolume(true));
+        
         reloadAllAlphaVolume(true);
       }
       /*--- Alpha Volume Script END ---*/
 
+
       document.addEventListener("DOMContentLoaded", () => {
         bodyEl.lang = currentLanguage;
-        setDarkModeIcon();
 
-        if (av.onlyNew) {
-          av.onlyNew.checked = true;
+        // --- START THEME LOGIC ---
+        function applyTheme(isDark) {
+            isDarkMode = isDark;
+            bodyEl.classList.toggle("dark-mode", isDarkMode);
+            setDarkModeIcon();
         }
 
-        const bonusOptionsContainer = document.getElementById("bonusOptions");
+        const prefersDarkScheme = window.matchMedia("(prefers-color-scheme: dark)");
+        applyTheme(prefersDarkScheme.matches);
+        prefersDarkScheme.addEventListener("change", (e) => applyTheme(e.matches));
+        darkModeToggle.addEventListener("click", () => applyTheme(!isDarkMode));
+        // --- END THEME LOGIC ---
+
+        if(av.onlyNew) {
+            av.onlyNew.checked = true;
+        }
+
+        const bonusOptionsContainer = document.getElementById('bonusOptions');
         if (bonusOptionsContainer) {
-          const bonusButtons =
-            bonusOptionsContainer.querySelectorAll(".bonus-button");
-          bonusButtons.forEach((button) => {
-            button.addEventListener("click", () => {
-              bonusButtons.forEach((btn) => btn.classList.remove("active"));
-              button.classList.add("active");
+            bonusOptionsContainer.querySelectorAll('.bonus-button').forEach(button => {
+                button.addEventListener('click', () => {
+                    bonusOptionsContainer.querySelector('.bonus-button.active').classList.remove('active');
+                    button.classList.add('active');
+                });
             });
-          });
         }
+
 
         document.querySelectorAll(".neobrutalist-card").forEach((card) => {
           const header = card.querySelector(".card-header");
-          const toggleButton = header
-            ? header.querySelector(".card-toggle-button")
-            : null;
+          const toggleButton = header ? header.querySelector(".card-toggle-button") : null;
           const contentId = header ? header.dataset.collapsibleTarget : null;
-          const cardId = card.id;
 
           if (header && toggleButton && contentId) {
             header.addEventListener("click", function (event) {
-              if (
-                event.target === toggleButton ||
-                toggleButton.contains(event.target) ||
-                ((event.target === header || header.contains(event.target)) &&
-                  !event.target.closest(
-                    "button:not(.card-toggle-button), a, input, select, textarea"
-                  ))
-              ) {
+              if (!event.target.closest("button:not(.card-toggle-button), a, input, select, textarea")) {
                 toggleCardContent(toggleButton);
               }
             });
 
             const contentElement = document.getElementById(contentId);
-            const iconElement =
-              toggleButton.querySelector("i.card-toggle-icon");
-
-            if (contentElement && iconElement) {
-              let isInitiallyOpen =
-                cardId === "volumeCalcCard" ||
-                cardId === "alphaScoreSimulatorCard";
-
-              if (cardId === "summaryCard" || cardId === "resultsCard") {
-                if (card) card.classList.add("hidden");
-                contentElement.classList.add("hidden");
-                toggleButton.setAttribute("aria-expanded", "false");
-                iconElement.setAttribute("data-lucide", "chevron-down");
-              } else if (isInitiallyOpen) {
-                contentElement.classList.remove("hidden");
-                toggleButton.setAttribute("aria-expanded", "true");
-                iconElement.setAttribute("data-lucide", "chevron-up");
-              } else {
-                contentElement.classList.add("hidden");
-                toggleButton.setAttribute("aria-expanded", "false");
-                iconElement.setAttribute("data-lucide", "chevron-down");
-              }
-            }
+            const isInitiallyHidden = contentElement.classList.contains('hidden');
+            toggleButton.setAttribute("aria-expanded", String(!isInitiallyHidden));
+            const icon = toggleButton.querySelector("i.card-toggle-icon");
+            if(icon) icon.setAttribute("data-lucide", isInitiallyHidden ? "chevron-down" : "chevron-up");
           }
         });
-
+        
         functionToRunOnDOMLoad();
         lucide.createIcons();
         updateUIText();
-        if (disclaimerSectionEl) disclaimerSectionEl.classList.remove("hidden");
+
       });
     </script>
   </body>
 </html>
+
